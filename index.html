@@ -1,0 +1,1731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GSD · Kolar Living Watershed Orchard Estate · Proposal</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ── TOKENS ── */
+:root{
+  --green:    #1E3C1E;
+  --green2:   #2E5C2E;
+  --green3:   #4A7C3A;
+  --green-lt: #E6EEE6;
+  --gold:     #B4861E;
+  --gold2:    #D4A62E;
+  --gold-lt:  #F5EDD6;
+  --parch:    #F7F3EA;
+  --parch2:   #EDE7D8;
+  --water:    #2A5C78;
+  --water-lt: #E0EBF2;
+  --soil:     #9C4820;
+  --soil-lt:  #F5E8E0;
+  --text:     #1A1A1A;
+  --mid:      #3C3830;
+  --muted:    #7A7060;
+  --rule:     rgba(30,60,30,0.12);
+  --rule2:    rgba(30,60,30,0.28);
+}
+
+/* ── RESET ── */
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:#F0EBE0;font-family:'EB Garamond',Georgia,serif;font-size:15px;color:var(--text);line-height:1.7;}
+
+/* ── SCREEN NAV ── */
+.screen-nav{position:fixed;top:0;left:0;right:0;z-index:100;background:var(--green);display:flex;align-items:center;justify-content:space-between;padding:0 28px;height:46px;box-shadow:0 2px 12px rgba(0,0,0,.22);}
+.screen-nav a{font-family:'Space Mono',monospace;font-size:10px;color:rgba(255,255,255,.65);text-decoration:none;letter-spacing:1.5px;text-transform:uppercase;padding:4px 10px;border-radius:2px;transition:color .2s;}
+.screen-nav a:hover{color:#fff;}
+.screen-nav .brand{font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--gold2);letter-spacing:2px;font-weight:600;}
+.print-btn{font-family:'Space Mono',monospace;font-size:10px;background:var(--gold);color:#fff;border:none;padding:6px 14px;cursor:pointer;letter-spacing:1px;border-radius:2px;}
+.print-btn:hover{background:var(--gold2);}
+
+/* ── PAGE WRAPPER ── */
+.page-wrap{max-width:794px;margin:0 auto;padding-top:46px;}
+
+/* ── COVER ── */
+.cover{background:var(--green);min-height:100vh;padding:0;position:relative;overflow:hidden;display:flex;flex-direction:column;}
+.cover-art{flex:1;min-height:340px;position:relative;}
+.cover-body{padding:44px 52px 52px;background:var(--green);}
+.cover-eyebrow{font-family:'Space Mono',monospace;font-size:9px;letter-spacing:3px;color:rgba(196,166,46,.7);text-transform:uppercase;margin-bottom:18px;}
+.cover-title{font-family:'Cormorant Garamond',serif;font-size:46px;font-weight:700;color:#F5F0E6;line-height:1.05;margin-bottom:8px;}
+.cover-sub{font-family:'Cormorant Garamond',serif;font-size:20px;font-style:italic;color:rgba(196,166,46,.9);margin-bottom:36px;}
+.cover-meta{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid rgba(255,255,255,.12);}
+.cover-meta-item{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08);}
+.cover-meta-item:nth-child(odd){padding-right:24px;border-right:1px solid rgba(255,255,255,.08);}
+.cover-meta-item:nth-child(even){padding-left:24px;}
+.cmi-lbl{font-family:'Space Mono',monospace;font-size:8.5px;letter-spacing:2px;color:rgba(196,166,46,.65);text-transform:uppercase;margin-bottom:3px;}
+.cmi-val{font-family:'EB Garamond',serif;font-size:14.5px;color:rgba(245,240,230,.9);}
+.wordmark{margin-top:36px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);}
+.wm-name{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;letter-spacing:5px;color:var(--gold2);}
+.wm-rule{width:280px;height:1px;background:rgba(196,166,46,.3);margin:7px 0;}
+.wm-tag{font-family:'Space Mono',monospace;font-size:8px;letter-spacing:2px;color:rgba(196,166,46,.5);}
+
+/* ── PART DIVIDERS ── */
+.part-divider{background:var(--green2);padding:22px 52px;border-top:3px solid var(--gold);border-bottom:1px solid rgba(255,255,255,.1);}
+.pd-tag{font-family:'Space Mono',monospace;font-size:9px;letter-spacing:3px;color:rgba(196,166,46,.7);text-transform:uppercase;margin-bottom:4px;}
+.pd-title{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:600;color:#F5F0E6;}
+.pd-sub{font-family:'EB Garamond',serif;font-size:14px;font-style:italic;color:rgba(245,240,230,.6);margin-top:4px;}
+
+/* ── MAIN CONTENT ── */
+.doc-section{background:var(--parch);padding:44px 52px;border-bottom:1px solid var(--parch2);}
+.doc-section:nth-child(even){background:#FAFAF6;}
+
+/* ── SECTION HEADERS ── */
+.sec-hdr{display:flex;align-items:baseline;gap:14px;margin-bottom:28px;padding-bottom:10px;border-bottom:1px solid var(--rule2);}
+.sec-ref{font-family:'Space Mono',monospace;font-size:8px;letter-spacing:2px;color:var(--gold);text-transform:uppercase;}
+.sec-title{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:var(--green);flex:1;}
+.sec-coord{font-family:'Space Mono',monospace;font-size:8px;color:var(--muted);letter-spacing:1px;}
+
+/* ── TYPOGRAPHY ── */
+p{margin-bottom:14px;font-size:15px;line-height:1.75;color:var(--mid);}
+p:last-child{margin-bottom:0;}
+.lead{font-size:17.5px;font-style:italic;color:var(--green);margin-bottom:20px;line-height:1.65;}
+strong{font-weight:600;color:var(--text);}
+em{font-style:italic;}
+
+/* ── GRIDS ── */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+
+/* ── PANELS / CARDS ── */
+.panel{background:#fff;border:1px solid var(--rule2);padding:20px;}
+.panel-grn{background:var(--green-lt);border:1px solid var(--rule2);padding:20px;}
+.panel-gold{background:var(--gold-lt);border:1px solid rgba(180,134,30,.25);padding:20px;}
+.panel-water{background:var(--water-lt);border:1px solid rgba(42,92,120,.2);padding:20px;}
+.panel-soil{background:var(--soil-lt);border:1px solid rgba(156,72,32,.2);padding:20px;}
+.panel-lbl{font-family:'Space Mono',monospace;font-size:8.5px;letter-spacing:2px;color:var(--gold);text-transform:uppercase;margin-bottom:5px;}
+.panel-title{font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--green);font-weight:600;margin-bottom:12px;}
+
+/* ── TABLES ── */
+.data-tbl{width:100%;border-collapse:collapse;font-size:13.5px;}
+.data-tbl th{background:var(--green);color:#F5F0E6;font-family:'Space Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;padding:9px 10px;text-align:left;}
+.data-tbl td{padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top;}
+.data-tbl tr:last-child td{border-bottom:none;}
+.data-tbl tr:nth-child(even) td{background:var(--parch2);}
+.data-tbl td:first-child{color:var(--muted);font-size:12px;letter-spacing:.5px;}
+.data-tbl td.val{color:var(--green);font-weight:500;}
+.data-tbl td.hi{color:var(--gold);font-weight:600;}
+.data-tbl td.ok{color:var(--green2);}
+.data-tbl td.lo{color:var(--soil);}
+
+/* ── SCOPE CARDS ── */
+.scope-card{border:1px solid var(--rule2);background:#fff;}
+.scope-card-hdr{padding:18px 22px;display:flex;align-items:center;gap:14px;}
+.scope-num{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;flex-shrink:0;}
+.scope-card-body{padding:0 22px 22px;}
+.scope-tag{font-family:'Space Mono',monospace;font-size:8px;letter-spacing:2px;text-transform:uppercase;margin-bottom:3px;}
+.scope-name{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;}
+.scope-area{font-size:12px;margin-top:2px;}
+.svc-list{list-style:none;margin:12px 0;border-top:1px solid var(--rule);}
+.svc-list li{padding:7px 0;border-bottom:1px solid var(--rule);font-size:13.5px;color:var(--mid);display:flex;align-items:flex-start;gap:8px;}
+.svc-list li::before{content:'→';color:var(--gold);font-size:12px;margin-top:2px;flex-shrink:0;}
+.del-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;}
+.del-tag{font-family:'Space Mono',monospace;font-size:8.5px;letter-spacing:1px;padding:3px 8px;background:var(--green-lt);color:var(--green2);border:1px solid var(--rule2);}
+
+/* ── VALUE PILLARS ── */
+.pillar-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px;}
+.pillar{background:#fff;border:1px solid var(--rule2);border-top:3px solid;padding:18px 14px;text-align:center;}
+.p-icon{font-size:28px;margin-bottom:9px;}
+.p-head{font-family:'Cormorant Garamond',serif;font-size:16px;color:var(--green);font-weight:600;margin-bottom:6px;}
+.p-body{font-size:12px;color:var(--muted);line-height:1.55;}
+
+/* ── EXPERIENCE ZONES ── */
+.zone-row{display:flex;gap:0;border:1px solid var(--rule2);margin-bottom:10px;background:#fff;}
+.zone-num{width:44px;background:var(--green);color:#F5F0E6;font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.zone-content{padding:14px 18px;flex:1;}
+.zone-name{font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--green);font-weight:600;margin-bottom:4px;}
+.zone-body{font-size:13.5px;color:var(--mid);}
+
+/* ── COMPARISON TABLE ── */
+.comp-tbl{width:100%;border-collapse:collapse;font-size:13px;}
+.comp-tbl th{background:var(--green);color:#F5F0E6;font-family:'Space Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;padding:10px 12px;text-align:left;}
+.comp-tbl th:first-child{background:var(--parch2);color:var(--muted);}
+.comp-tbl td{padding:9px 12px;border-bottom:1px solid var(--rule);}
+.comp-tbl td:nth-child(2){color:var(--soil);background:rgba(156,72,32,.04);}
+.comp-tbl td:nth-child(3){color:var(--green2);background:rgba(46,92,46,.04);font-weight:500;}
+.comp-tbl tr:last-child td{border-bottom:none;}
+
+/* ── PLANT PALETTE ── */
+.plant-row{display:flex;gap:0;border-bottom:1px solid var(--rule);padding:9px 0;}
+.plant-sci{font-family:'EB Garamond',serif;font-style:italic;font-size:14px;color:var(--text);min-width:200px;}
+.plant-com{font-size:13px;color:var(--muted);min-width:140px;padding-left:12px;}
+.plant-fn{font-size:12px;color:var(--green2);padding-left:12px;}
+
+/* ── DELIVERABLES MATRIX ── */
+.del-matrix{width:100%;border-collapse:collapse;font-size:12.5px;}
+.del-matrix th{background:var(--green);color:#F5F0E6;font-family:'Space Mono',monospace;font-size:8.5px;letter-spacing:1px;padding:9px 10px;text-align:center;}
+.del-matrix th:first-child{text-align:left;}
+.del-matrix td{padding:8px 10px;border:1px solid var(--rule);text-align:center;font-size:13px;}
+.del-matrix td:first-child{text-align:left;font-size:12.5px;color:var(--mid);}
+.del-matrix td.check{color:var(--green2);font-size:15px;}
+.del-matrix td.dash{color:var(--rule2);}
+.del-matrix tr:nth-child(even) td{background:var(--parch2);}
+
+/* ── PART B: COMMERCIAL ── */
+.part-b-wrap{background:var(--parch);padding:44px 52px;}
+.fee-section{margin-bottom:28px;}
+.fee-section-title{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--green);font-weight:600;margin-bottom:12px;padding-bottom:7px;border-bottom:1px solid var(--rule2);}
+.fee-row{display:flex;align-items:baseline;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--rule);gap:20px;}
+.fee-label{font-size:14px;color:var(--mid);flex:1;line-height:1.4;}
+.fee-input{border:none;border-bottom:1.5px solid var(--gold);background:transparent;font-family:'EB Garamond',serif;font-size:16px;color:var(--text);width:180px;padding:4px 0;text-align:right;outline:none;}
+.fee-input::placeholder{color:rgba(180,134,30,.4);font-style:italic;}
+.fee-note{font-size:12px;color:var(--muted);font-style:italic;}
+.fee-total{background:var(--green);padding:14px 18px;display:flex;align-items:center;justify-content:space-between;margin-top:10px;}
+.fee-total-lbl{font-family:'Cormorant Garamond',serif;font-size:18px;color:#F5F0E6;font-weight:600;}
+.fee-total-input{border:none;border-bottom:2px solid var(--gold2);background:transparent;font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--gold2);width:200px;text-align:right;outline:none;padding:4px 0;}
+.fee-total-input::placeholder{color:rgba(212,166,46,.4);}
+.milestone-tbl{width:100%;border-collapse:collapse;margin-top:12px;}
+.milestone-tbl th{background:var(--green2);color:#F5F0E6;font-family:'Space Mono',monospace;font-size:9px;letter-spacing:1px;text-transform:uppercase;padding:8px 12px;text-align:left;}
+.milestone-tbl td{padding:9px 12px;border-bottom:1px solid var(--rule);font-size:13.5px;color:var(--mid);}
+.milestone-tbl td:last-child{text-align:right;}
+.milestone-tbl .m-input{border:none;border-bottom:1px solid var(--gold);background:transparent;font-family:'EB Garamond',serif;font-size:14px;color:var(--text);width:150px;text-align:right;outline:none;padding:2px 0;}
+.terms-box{background:var(--parch2);border-left:3px solid var(--gold);padding:18px;margin-top:20px;font-size:13.5px;color:var(--mid);line-height:1.7;}
+.validity-strip{background:var(--green);padding:14px 18px;margin-top:20px;display:flex;justify-content:space-between;align-items:center;}
+.validity-text{font-family:'Space Mono',monospace;font-size:10px;color:rgba(245,240,230,.8);letter-spacing:1.5px;}
+.validity-date{font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--gold2);}
+
+/* ── PART C BOARD ── */
+.board-page{background:var(--green);padding:40px 52px;border-bottom:2px solid var(--gold);}
+.board-hdr{margin-bottom:28px;}
+.board-tag{font-family:'Space Mono',monospace;font-size:9px;letter-spacing:3px;color:rgba(196,166,46,.7);text-transform:uppercase;margin-bottom:6px;}
+.board-title{font-family:'Cormorant Garamond',serif;font-size:32px;color:#F5F0E6;font-weight:700;}
+.board-white{background:var(--parch);padding:40px 52px;border-bottom:2px solid var(--rule2);}
+.board-white .sec-title{color:var(--green);}
+
+/* ── STAT BOXES ── */
+.stat-box{background:#fff;border:1px solid var(--rule2);padding:16px;text-align:center;}
+.stat-val{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:700;color:var(--green);line-height:1;}
+.stat-unit{font-size:13px;color:var(--muted);margin-top:3px;}
+.stat-sub{font-family:'Space Mono',monospace;font-size:9px;color:var(--muted);letter-spacing:1px;margin-top:5px;}
+
+/* ── BIRD ROW ── */
+.bird-row{display:flex;gap:0;border-bottom:1px solid var(--rule);padding:9px 0;align-items:flex-start;}
+.bird-sci{font-family:'EB Garamond',serif;font-style:italic;font-size:14px;min-width:200px;}
+.bird-com{font-size:13.5px;color:var(--mid);min-width:160px;padding-left:12px;}
+.bird-fn{font-size:12px;color:var(--green3);padding-left:12px;}
+.bird-hab{font-size:12px;color:var(--water);padding-left:12px;min-width:110px;}
+
+/* ── INFOBOX ── */
+.infobox{border-left:3px solid;padding:14px 16px;margin:14px 0;font-size:14px;line-height:1.7;}
+.infobox-green{border-color:var(--green2);background:var(--green-lt);}
+.infobox-gold{border-color:var(--gold);background:var(--gold-lt);}
+.infobox-water{border-color:var(--water);background:var(--water-lt);}
+.infobox-soil{border-color:var(--soil);background:var(--soil-lt);}
+.infobox-lbl{font-family:'Space Mono',monospace;font-size:8.5px;letter-spacing:2px;color:inherit;opacity:.65;text-transform:uppercase;margin-bottom:5px;}
+.infobox strong{color:inherit;}
+
+/* ── LETTER ── */
+.letter{background:var(--parch);padding:52px;border-bottom:1px solid var(--rule2);}
+.letter-date{font-family:'Space Mono',monospace;font-size:10px;color:var(--muted);margin-bottom:32px;letter-spacing:1px;}
+.letter-addr{margin-bottom:28px;}
+.letter-addr .name{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;color:var(--green);}
+.letter-addr .dets{font-size:13.5px;color:var(--muted);line-height:1.7;}
+.letter-subj{font-family:'Cormorant Garamond',serif;font-size:15px;font-weight:600;color:var(--text);border-bottom:1px solid var(--rule2);padding-bottom:10px;margin-bottom:22px;line-height:1.4;}
+.letter-body p{font-size:14.5px;margin-bottom:16px;}
+.letter-sign{margin-top:32px;}
+.sign-name{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;color:var(--green);}
+.sign-title{font-size:13px;color:var(--muted);}
+
+/* ── FOOTER ── */
+.doc-footer{background:var(--green);padding:28px 52px;display:flex;justify-content:space-between;align-items:center;}
+.df-firm{font-family:'Cormorant Garamond',serif;font-size:17px;letter-spacing:2px;color:var(--gold2);}
+.df-ref{font-family:'Space Mono',monospace;font-size:9px;color:rgba(245,240,230,.4);letter-spacing:1.5px;}
+
+/* ── PRINT ── */
+@media print{
+  @page{size:A4;margin:18mm 18mm 18mm 18mm;}
+  .screen-nav,.print-btn{display:none!important;}
+  .page-wrap{padding-top:0;max-width:100%;}
+  body{background:#fff;}
+  .cover{min-height:auto;page-break-after:always;}
+  .letter{page-break-after:always;}
+  .part-divider{page-break-before:always;page-break-after:avoid;}
+  .part-b-wrap{page-break-before:always;}
+  .board-page,.board-white{page-break-before:always;}
+  .doc-section{break-inside:avoid;}
+  .scope-card{break-inside:avoid;}
+  .fee-row{break-inside:avoid;}
+  .fee-input,.milestone-tbl .m-input,.fee-total-input{
+    -webkit-print-color-adjust:exact;
+    border-bottom-color:#B4861E;
+  }
+  .panel,.panel-grn,.panel-gold,.panel-water,.panel-soil{border:1px solid #ccc;}
+  h1,h2,h3{color:#1E3C1E!important;}
+}
+</style>
+</head>
+<body>
+<!-- ── SCREEN NAV ── -->
+<nav class="screen-nav">
+  <div class="brand">GREENSCAPE DESIGNZ</div>
+  <div style="display:flex;gap:6px;align-items:center;">
+    <a href="#cover">Cover</a>
+    <a href="#letter">Letter</a>
+    <a href="#part-a">Part A</a>
+    <a href="#part-b">Part B</a>
+    <a href="#part-c">Part C</a>
+  </div>
+  <button class="print-btn" onclick="window.print()">⎙ Print / Export PDF</button>
+</nav>
+
+<div class="page-wrap">
+
+<!-- ════════════════════════════ COVER ════════════════════════════ -->
+<section id="cover" class="cover">
+  <!-- Cover Landscape Art -->
+  <div class="cover-art">
+    <svg viewBox="0 0 794 340" style="width:100%;display:block;" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#0C1F0C"/>
+          <stop offset="100%" stop-color="#1E3C1E"/>
+        </linearGradient>
+        <pattern id="orch" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+          <circle cx="14" cy="14" r="5" fill="rgba(74,124,58,.45)"/>
+          <circle cx="14" cy="14" r="2" fill="rgba(74,124,58,.35)"/>
+        </pattern>
+      </defs>
+      <rect width="794" height="340" fill="url(#skyg)"/>
+      <!-- Stars -->
+      <circle cx="120" cy="30" r="1" fill="rgba(255,255,255,.45)"/>
+      <circle cx="240" cy="18" r=".8" fill="rgba(255,255,255,.35)"/>
+      <circle cx="380" cy="40" r="1" fill="rgba(255,255,255,.4)"/>
+      <circle cx="550" cy="22" r=".8" fill="rgba(255,255,255,.3)"/>
+      <circle cx="680" cy="35" r="1" fill="rgba(255,255,255,.5)"/>
+      <circle cx="760" cy="16" r=".7" fill="rgba(255,255,255,.38)"/>
+      <!-- Granite hills (distant) -->
+      <ellipse cx="620" cy="210" rx="130" ry="65" fill="rgba(40,60,35,.65)"/>
+      <ellipse cx="720" cy="220" rx="90" ry="55" fill="rgba(35,55,30,.55)"/>
+      <ellipse cx="100" cy="225" rx="80" ry="45" fill="rgba(38,58,33,.5)"/>
+      <!-- Ground plateau -->
+      <rect x="0" y="240" width="794" height="100" fill="rgba(26,52,22,.8)"/>
+      <!-- Orchard rows -->
+      <rect x="0" y="252" width="794" height="88" fill="url(#orch)" opacity="0.6"/>
+      <!-- Horizon line -->
+      <line x1="0" y1="240" x2="794" y2="240" stroke="rgba(180,134,30,.25)" stroke-width="1"/>
+      <!-- Water body -->
+      <ellipse cx="320" cy="268" rx="68" ry="18" fill="rgba(42,92,120,.45)"/>
+      <ellipse cx="320" cy="268" rx="68" ry="18" fill="rgba(42,92,120,.15)" transform="scale(1.04)"/>
+      <!-- Simple farmhouse -->
+      <rect x="370" y="228" width="72" height="34" fill="rgba(60,42,28,.72)"/>
+      <polygon points="365,228 448,228 406,208" fill="rgba(80,58,38,.78)"/>
+      <rect x="390" y="246" width="14" height="16" fill="rgba(42,92,120,.5)"/>
+      <rect x="416" y="246" width="14" height="16" fill="rgba(42,92,120,.5)"/>
+      <!-- Survey grid overlay -->
+      <line x1="0" y1="85" x2="794" y2="85" stroke="rgba(196,166,46,.07)" stroke-width="1"/>
+      <line x1="0" y1="170" x2="794" y2="170" stroke="rgba(196,166,46,.07)" stroke-width="1"/>
+      <line x1="198" y1="0" x2="198" y2="340" stroke="rgba(196,166,46,.06)" stroke-width="1"/>
+      <line x1="397" y1="0" x2="397" y2="340" stroke="rgba(196,166,46,.06)" stroke-width="1"/>
+      <line x1="596" y1="0" x2="596" y2="340" stroke="rgba(196,166,46,.06)" stroke-width="1"/>
+      <!-- Coordinates -->
+      <text x="14" y="22" font-family="monospace" font-size="9" fill="rgba(196,166,46,.45)" letter-spacing="1">13°06′43.7″N  78°15′52.2″E</text>
+      <text x="14" y="36" font-family="monospace" font-size="9" fill="rgba(196,166,46,.3)" letter-spacing="1">KOLAR PLATEAU  ·  850 m ASL</text>
+      <!-- Swale lines -->
+      <path d="M 0,270 Q 100,265 200,272 Q 300,279 400,270 Q 500,261 600,270 Q 700,279 794,270" fill="none" stroke="rgba(42,92,120,.3)" stroke-width="1.5" stroke-dasharray="6,4"/>
+      <path d="M 0,285 Q 120,280 250,288 Q 380,296 500,285 Q 630,274 794,285" fill="none" stroke="rgba(42,92,120,.2)" stroke-width="1" stroke-dasharray="5,5"/>
+      <!-- Legend dots -->
+      <circle cx="640" cy="290" r="5" fill="rgba(74,124,58,.7)"/>
+      <text x="650" y="294" font-family="monospace" font-size="8" fill="rgba(245,240,230,.45)">Orchard</text>
+      <circle cx="640" cy="308" r="5" fill="rgba(42,92,120,.7)"/>
+      <text x="650" y="312" font-family="monospace" font-size="8" fill="rgba(245,240,230,.45)">Water</text>
+    </svg>
+  </div>
+  <!-- Cover Body -->
+  <div class="cover-body">
+    <div class="cover-eyebrow">Technical &amp; Commercial Proposal · GSD/KOL/2026/001</div>
+    <h1 class="cover-title">Kolar Living Watershed<br>Orchard Estate</h1>
+    <p class="cover-sub">Landscape Architecture · Estate Masterplanning · Resilience Strategy</p>
+    <div class="cover-meta">
+      <div class="cover-meta-item">
+        <div class="cmi-lbl">Prepared For</div>
+        <div class="cmi-val">Mr. Lohith Reddy<br>Chandra Reddy &amp; Family Farm Estate</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cmi-lbl">Project Location</div>
+        <div class="cmi-val">Kolar District, Karnataka<br>13°06′N · 78°15′E</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cmi-lbl">Site Area</div>
+        <div class="cmi-val">23.06 Acres (93,772 m²)</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cmi-lbl">Proposal Date</div>
+        <div class="cmi-val">June 2026<br>Valid 30 Days from Issue</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cmi-lbl">Prepared By</div>
+        <div class="cmi-val">Anirban Pal<br>Principal Landscape Architect</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cmi-lbl">Proposal Reference</div>
+        <div class="cmi-val">GSD / KOL / 2026 / 001</div>
+      </div>
+    </div>
+    <div class="wordmark">
+      <div class="wm-name">GREENSCAPE DESIGNZ</div>
+      <div class="wm-rule"></div>
+      <div class="wm-tag">LANDSCAPE ARCHITECTURE · ECOLOGICAL DESIGN · RESILIENCE STRATEGY</div>
+      <div class="wm-tag" style="margin-top:4px;color:rgba(196,166,46,.35);">SG Palya, Bengaluru · greenscapedesignz@gmail.com · +91 88613 17426</div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════ LETTER ════════════════════════════ -->
+<section id="letter" class="letter">
+  <div class="letter-date">15 JUNE 2026</div>
+  <div class="letter-addr">
+    <div class="name">Mr. Lohith Reddy</div>
+    <div class="dets">Chandra Reddy &amp; Family Farm Estate<br>Kolar District, Karnataka</div>
+  </div>
+  <div class="letter-subj">
+    Subject: Proposal for Landscape Architecture, Estate Masterplanning and Resilience Strategy Services<br>
+    Chandra Reddy &amp; Family Farm Estate · Kolar · 23.06 Acres<br>
+    Ref: GSD/KOL/2026/001
+  </div>
+  <div class="letter-body">
+    <p>Dear Mr. Lohith Reddy,</p>
+    <p>We are pleased to present our Technical and Commercial Proposal for Landscape Architecture, Estate Masterplanning and Resilience Strategy for the Chandra Reddy &amp; Family Farm Estate, Kolar.</p>
+    <p>This proposal has been developed following an extended site intelligence exercise encompassing geospatial analysis, ecological survey, soil laboratory analysis, rainfall and watershed modelling, landscape lifestyle discovery, and a thorough review of Kolar's geological, climatic, and ecological character. What has emerged is not a conventional farmhouse landscaping brief — it is a significant opportunity to transform an existing productive estate into a Living Watershed Orchard Estate that creates measurable ecological, economic, and experiential value for your family across generations.</p>
+    <p>The estate already possesses substantial capital: established coconut, mango, guava, jamun, sugar apple, lemon, and pomegranate orchards; existing water bodies; a functioning ecological network; and 7.45 crore litres of annual rainfall. Our role is to design a framework that elevates and leverages this existing capital — not replace it.</p>
+    <p>We present our services across three clearly defined scopes that address the estate at different scales: overall landscape masterplanning and engineering for the full 23 acres, a strategic planting and enhancement programme for the 20.5-acre productive farm, and a detailed landscape design for the 2.5-acre farmhouse zone. Together, these constitute a coherent, integrated strategy for the entire estate.</p>
+    <p>We look forward to the opportunity to work with your family on what we believe will be one of the most significant resilience-focused private estates in the Kolar region.</p>
+  </div>
+  <div class="letter-sign">
+    <p style="margin-bottom:6px;font-size:14px;color:var(--muted);">Yours sincerely,</p>
+    <div class="sign-name">Anirban Pal</div>
+    <div class="sign-title">Principal Landscape Architect<br>B.Arch (Landscape), School of Planning &amp; Architecture, New Delhi, 2001<br>Greenscape Designz, Bengaluru</div>
+  </div>
+</section>
+
+<!-- ════════════════════════════ PART A DIVIDER ════════════════════════════ -->
+<div id="part-a" class="part-divider">
+  <div class="pd-tag">Part A</div>
+  <div class="pd-title">Technical Proposal</div>
+  <div class="pd-sub">Site Intelligence · Project Vision · Scope of Services · Deliverables</div>
+</div>
+
+<!-- ── A1: PROJECT UNDERSTANDING ── -->
+<div id="a1" class="doc-section">
+  <div class="sec-hdr">
+    <span class="sec-ref">A1</span>
+    <h2 class="sec-title">Project Understanding &amp; Context</h2>
+    <span class="sec-coord">13°06′N / 78°15′E · 850 m ASL</span>
+  </div>
+  <p class="lead">The Chandra Reddy Farm Estate is not a greenfield development opportunity. It is an existing productive agricultural estate of substantial ecological, hydrological, and agricultural capital — and this distinction defines everything about our design approach.</p>
+  <p>Located on the Kolar Plateau at approximately 850m elevation, the 23.06-acre estate is characterised by established orchards occupying approximately 20.5 acres, two existing water bodies, a functioning dry scrub ecosystem with documented bird diversity, and red granitic soils of confirmed productive capacity. The remaining 2.5 acres presents the primary design opportunity for the farmhouse lifestyle zone.</p>
+  <p>The Landscape Lifestyle Discovery process has confirmed that the client's aspirations are unusually aligned with the site's natural trajectory. Where most projects involve a conflict between what the land wants to become and what the client wants it to be, this estate presents a rare convergence: water-first design, native ecology, productive landscape, low maintenance, and long-term resilience are values held equally by the site and by the Reddy family.</p>
+  
+  <div class="g4" style="margin:24px 0;">
+    <div class="stat-box">
+      <div class="stat-val">23.06</div>
+      <div class="stat-unit">Total Acres</div>
+      <div class="stat-sub">93,772 m² · Kolar Plateau</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-val">7.45 Cr</div>
+      <div class="stat-unit">Litres Annual Rainfall</div>
+      <div class="stat-sub">74.5 Million Litres · 800mm</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-val">20.5</div>
+      <div class="stat-unit">Acres · Existing Orchard</div>
+      <div class="stat-sub">7 crop varieties · Productive</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-val">2.5</div>
+      <div class="stat-unit">Acres · Design Zone</div>
+      <div class="stat-sub">Farmhouse + Lifestyle + Ecology</div>
+    </div>
+  </div>
+
+  <div class="infobox infobox-green">
+    <div class="infobox-lbl">The Strategic Insight</div>
+    The highest-value design intervention for this estate is not the farmhouse garden. It is the <strong>transformation of 7.45 crore litres of annual rainfall into groundwater, soil carbon, biodiversity, and food — with the farmhouse landscape as the experiential centrepiece</strong> of a functioning watershed system.
+  </div>
+</div>
+
+<!-- ── A2: SITE INTELLIGENCE ── -->
+<div id="a2" class="doc-section">
+  <div class="sec-hdr">
+    <span class="sec-ref">A2</span>
+    <h2 class="sec-title">Site Intelligence Summary</h2>
+    <span class="sec-coord">Geology · Soil · Climate · Ecology · Hydrology</span>
+  </div>
+
+  <!-- Climate -->
+  <div class="panel-lbl" style="margin-bottom:8px;">CLIMATE PROFILE · KOLAR PLATEAU</div>
+  <div class="g2" style="margin-bottom:20px;">
+    <div>
+      <!-- Climate SVG -->
+      <svg viewBox="0 0 360 180" style="width:100%;background:#fff;border:1px solid var(--rule2);display:block;">
+        <!-- Axes -->
+        <line x1="38" y1="20" x2="38" y2="145" stroke="#ccc" stroke-width="1"/>
+        <line x1="38" y1="145" x2="348" y2="145" stroke="#ccc" stroke-width="1"/>
+        <!-- Grid -->
+        <line x1="38" y1="50" x2="348" y2="50" stroke="#eee" stroke-width="1"/>
+        <line x1="38" y1="80" x2="348" y2="80" stroke="#eee" stroke-width="1"/>
+        <line x1="38" y1="110" x2="348" y2="110" stroke="#eee" stroke-width="1"/>
+        <!-- Rainfall bars: slot width=25.8; start x=39; centres at ~52,78,104...
+             Rainfall (mm): J4,F7,M13,A25,M72,J65,J85,A110,S115,O105,N55,D15
+             Scale: 120mm=120px; 1mm=1px; top=145 -->
+        <rect x="39" y="141" width="20" height="4"  fill="rgba(42,92,120,.55)"/>
+        <rect x="65" y="138" width="20" height="7"  fill="rgba(42,92,120,.55)"/>
+        <rect x="91" y="132" width="20" height="13" fill="rgba(42,92,120,.6)"/>
+        <rect x="117" y="120" width="20" height="25" fill="rgba(42,92,120,.65)"/>
+        <rect x="143" y="73"  width="20" height="72" fill="rgba(42,92,120,.75)"/>
+        <rect x="169" y="80"  width="20" height="65" fill="rgba(42,92,120,.75)"/>
+        <rect x="195" y="60"  width="20" height="85" fill="rgba(42,92,120,.8)"/>
+        <rect x="221" y="35"  width="20" height="110" fill="rgba(42,92,120,.85)"/>
+        <rect x="247" y="30"  width="20" height="115" fill="rgba(42,92,120,.85)"/>
+        <rect x="273" y="40"  width="20" height="105" fill="rgba(42,92,120,.8)"/>
+        <rect x="299" y="90"  width="20" height="55" fill="rgba(42,92,120,.7)"/>
+        <rect x="325" y="130" width="20" height="15" fill="rgba(42,92,120,.55)"/>
+        <!-- Max temp line: T°C(26,29,33,36,35,30,27,28,28,28,26,24)
+             y=145-T*3.2 → 62,52,40,30,33,49,59,55,55,55,62,68 -->
+        <polyline points="49,62 75,52 101,40 127,30 153,33 179,49 205,59 231,55 257,55 283,55 309,62 335,68"
+          fill="none" stroke="#9C4820" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <!-- April marker -->
+        <line x1="127" y1="20" x2="127" y2="145" stroke="rgba(156,72,32,.3)" stroke-width="1" stroke-dasharray="3,3"/>
+        <text x="127" y="16" font-size="8" fill="#9C4820" text-anchor="middle" font-family="monospace">APR⚠</text>
+        <!-- Month labels -->
+        <text x="49"  y="158" font-size="8.5" fill="#aaa" text-anchor="middle" font-family="monospace">J</text>
+        <text x="75"  y="158" font-size="8.5" fill="#aaa" text-anchor="middle" font-family="monospace">F</text>
+        <text x="101" y="158" font-size="8.5" fill="#aaa" text-anchor="middle" font-family="monospace">M</text>
+        <text x="127" y="158" font-size="8.5" fill="#9C4820" text-anchor="middle" font-family="monospace">A</text>
+        <text x="153" y="158" font-size="8.5" fill="#aaa" text-anchor="middle" font-family="monospace">M</text>
+        <text x="179" y="158" font-size="8.5" fill="#aaa" text-anchor="middle" font-family="monospace">J</text>
+        <text x="205" y="158" font-size="8.5" fill="#aaa" text-anchor="middle" font-family="monospace">J</text>
+        <text x="231" y="158" font-size="8.5" fill="#aaa" text-anchor="middle" font-family="monospace">A</text>
+        <text x="257" y="158" font-size="8.5" fill="#aaa" text-anchor="middle" font-family="monospace">S</text>
+        <text x="283" y="158" font-size="8.5" fill="#aaa" text-anchor="middle" font-family="monospace">O</text>
+        <text x="309" y="158" font-size="8.5" fill="#aaa" text-anchor="middle" font-family="monospace">N</text>
+        <text x="335" y="158" font-size="8.5" fill="#aaa" text-anchor="middle" font-family="monospace">D</text>
+        <!-- Y-axis labels -->
+        <text x="34" y="24" font-size="8" fill="#aaa" text-anchor="end" font-family="monospace">120</text>
+        <text x="34" y="54" font-size="8" fill="#aaa" text-anchor="end" font-family="monospace">80</text>
+        <text x="34" y="84" font-size="8" fill="#aaa" text-anchor="end" font-family="monospace">40</text>
+        <!-- Legend -->
+        <rect x="39" y="168" width="12" height="7" fill="rgba(42,92,120,.75)"/>
+        <text x="55" y="175" font-size="8" fill="#aaa" font-family="monospace">Rainfall (mm)</text>
+        <line x1="145" y1="172" x2="165" y2="172" stroke="#9C4820" stroke-width="2"/>
+        <text x="170" y="175" font-size="8" fill="#aaa" font-family="monospace">Max Temp (°C)</text>
+      </svg>
+    </div>
+    <table class="data-tbl">
+      <tr><th colspan="2">Climate Parameters</th></tr>
+      <tr><td>Elevation</td><td class="val">~850 m ASL</td></tr>
+      <tr><td>Annual Rainfall</td><td class="val">700–800 mm avg.</td></tr>
+      <tr><td>Peak Rainfall</td><td class="val">Aug–Sep (SW Monsoon)</td></tr>
+      <tr><td>Secondary Rainfall</td><td class="val">Oct–Nov (NE Monsoon)</td></tr>
+      <tr><td>Peak Heat (Apr)</td><td class="hi">35–38°C</td></tr>
+      <tr><td>Winter Minimum</td><td class="val">~13°C (Jan)</td></tr>
+      <tr><td>Design Test Season</td><td class="hi">April — "How does it work in April?"</td></tr>
+      <tr><td>Peak Comfort Season</td><td class="ok">November–February</td></tr>
+      <tr><td>Climate Classification</td><td class="val">Semi-Arid Tropical, Deccan Plateau</td></tr>
+    </table>
+  </div>
+
+  <!-- Soil Intelligence -->
+  <div class="panel-lbl" style="margin-bottom:8px;margin-top:6px;">SOIL INTELLIGENCE · LABORATORY ANALYSIS SUMMARY</div>
+  <div class="g2" style="margin-bottom:20px;gap:20px;">
+    <!-- Soil OC chart -->
+    <div>
+      <svg viewBox="0 0 360 170" style="width:100%;background:#fff;border:1px solid var(--rule2);display:block;">
+        <!-- Title -->
+        <text x="14" y="18" font-family="monospace" font-size="9" fill="#7A7060" letter-spacing="1">ORGANIC CARBON %</text>
+        <!-- Benchmark -->
+        <line x1="40" y1="52" x2="340" y2="52" stroke="rgba(180,134,30,.45)" stroke-width="1.5" stroke-dasharray="5,3"/>
+        <text x="344" y="55" font-family="monospace" font-size="8" fill="#B4861E">0.75%</text>
+        <!-- Bars OC: Mango 0.56, Coconut 0.46, Lemon 0.43, Guava 0.42 
+             Scale: 0.75=125px; 1%=166.7px; bar height=OC*166.7; bars from y=145 -->
+        <!-- Mango: 0.56 → 93px -->
+        <rect x="55" y="52" width="52" height="93" fill="rgba(74,124,58,.6)"/>
+        <rect x="55" y="52" width="52" height="93" fill="url(#diago)" opacity=".1"/>
+        <text x="81" y="48" font-size="9" fill="#2E5C2E" text-anchor="middle" font-family="monospace">0.56%</text>
+        <!-- Coconut: 0.46 → 77px -->
+        <rect x="132" y="68" width="52" height="77" fill="rgba(74,124,58,.5)"/>
+        <text x="158" y="64" font-size="9" fill="#2E5C2E" text-anchor="middle" font-family="monospace">0.46%</text>
+        <!-- Lemon: 0.43 → 72px -->
+        <rect x="209" y="73" width="52" height="72" fill="rgba(74,124,58,.45)"/>
+        <text x="235" y="69" font-size="9" fill="#2E5C2E" text-anchor="middle" font-family="monospace">0.43%</text>
+        <!-- Guava: 0.42 → 70px -->
+        <rect x="286" y="75" width="52" height="70" fill="rgba(74,124,58,.42)"/>
+        <text x="312" y="71" font-size="9" fill="#2E5C2E" text-anchor="middle" font-family="monospace">0.42%</text>
+        <!-- Baseline -->
+        <line x1="40" y1="145" x2="350" y2="145" stroke="#ccc" stroke-width="1"/>
+        <!-- Labels -->
+        <text x="81" y="158" font-size="8.5" fill="#7A7060" text-anchor="middle">Mango</text>
+        <text x="158" y="158" font-size="8.5" fill="#7A7060" text-anchor="middle">Coconut</text>
+        <text x="235" y="158" font-size="8.5" fill="#7A7060" text-anchor="middle">Lemon</text>
+        <text x="312" y="158" font-size="8.5" fill="#7A7060" text-anchor="middle">Guava</text>
+        <!-- Target note -->
+        <text x="14" y="55" font-size="7.5" fill="#B4861E" font-family="monospace">TARGET</text>
+      </svg>
+      <p style="font-size:11.5px;color:var(--muted);margin-top:5px;font-style:italic;">All blocks below 0.75% OC target. The primary soil intervention is biological, not chemical.</p>
+    </div>
+    <table class="data-tbl">
+      <tr><th>Parameter</th><th>Value</th><th>Status</th></tr>
+      <tr><td>pH (average)</td><td class="val">7.3–7.6</td><td class="ok">✓ Ideal</td></tr>
+      <tr><td>Electrical Conductivity</td><td class="val">0.8–0.9 dS/m</td><td class="ok">✓ No salinity</td></tr>
+      <tr><td>Organic Carbon</td><td class="val">0.42–0.56%</td><td class="lo">↑ Below target</td></tr>
+      <tr><td>Nitrogen (N)</td><td class="val">282–288 kg/ha</td><td class="ok">✓ Adequate</td></tr>
+      <tr><td>Phosphorus (P)</td><td class="val">21–24 kg/ha</td><td class="val">~ Moderate</td></tr>
+      <tr><td>Potassium (K)</td><td class="val">125–128 kg/ha</td><td class="ok">✓ Adequate</td></tr>
+      <tr><td>Drainage</td><td class="val">Fast / Well-drained</td><td class="ok">✓ Excellent recharge</td></tr>
+      <tr><td>Rooting Depth</td><td class="val">Deep (Granitic)</td><td class="ok">✓ Tree-positive</td></tr>
+    </table>
+  </div>
+  <div class="infobox infobox-soil">
+    <div class="infobox-lbl">Soil Inference</div>
+    <strong>The soil is not degraded — it is biologically underdeveloped.</strong> Excellent mineral capital, drainage, and pH exist. The single constraint is organic carbon (&lt;0.5% across all blocks vs 0.75% target). The strategy is biomass generation and cycling — not soil importation. Every tonne of imported soil becomes redundant once native root systems establish.
+  </div>
+
+  <!-- Birds -->
+  <div class="panel-lbl" style="margin-bottom:8px;margin-top:22px;">ECOLOGICAL SURVEY · OBSERVED AVIFAUNA (MERLIN BIRD ID)</div>
+  <div style="border:1px solid var(--rule2);background:#fff;margin-bottom:14px;">
+    <div style="padding:9px 12px;background:var(--green);font-family:'Space Mono',monospace;font-size:9px;color:rgba(245,240,230,.8);letter-spacing:1.5px;display:grid;grid-template-columns:200px 160px 1fr 120px;">
+      <span>Scientific Name</span><span>Common Name</span><span>Ecological Function</span><span>Habitat Type</span>
+    </div>
+    <div class="bird-row" style="padding:9px 12px;display:grid;grid-template-columns:200px 160px 1fr 120px;">
+      <span class="bird-sci">Orthotomus sutorius</span><span class="bird-com">Common Tailorbird</span><span class="bird-fn">Insect control · Understorey</span><span class="bird-hab">Dense scrub</span>
+    </div>
+    <div class="bird-row" style="padding:9px 12px;display:grid;grid-template-columns:200px 160px 1fr 120px;background:var(--parch2);">
+      <span class="bird-sci">Mirafra affinis</span><span class="bird-com">Jerdon's Bushlark</span><span class="bird-fn">Grassland indicator · Seed eater</span><span class="bird-hab">Open grassland</span>
+    </div>
+    <div class="bird-row" style="padding:9px 12px;display:grid;grid-template-columns:200px 160px 1fr 120px;">
+      <span class="bird-sci">Pavo cristatus</span><span class="bird-com">Indian Peafowl</span><span class="bird-fn">Ground forager · Pest control</span><span class="bird-hab">Mosaic habitat</span>
+    </div>
+    <div class="bird-row" style="padding:9px 12px;display:grid;grid-template-columns:200px 160px 1fr 120px;background:var(--parch2);">
+      <span class="bird-sci">Prinia socialis</span><span class="bird-com">Ashy Prinia</span><span class="bird-fn">Insect control · Nesting shrubs</span><span class="bird-hab">Scrub &amp; edges</span>
+    </div>
+    <div class="bird-row" style="padding:9px 12px;display:grid;grid-template-columns:200px 160px 1fr 120px;">
+      <span class="bird-sci">Prinia sylvatica</span><span class="bird-com">Jungle Prinia</span><span class="bird-fn">Insect control</span><span class="bird-hab">Dense grassland</span>
+    </div>
+    <div class="bird-row" style="padding:9px 12px;display:grid;grid-template-columns:200px 160px 1fr 120px;background:var(--parch2);">
+      <span class="bird-sci">Leptocoma zeylonica</span><span class="bird-com">Purple-rumped Sunbird</span><span class="bird-fn">Primary nectar pollinator</span><span class="bird-hab">Flowering trees</span>
+    </div>
+    <div style="padding:9px 12px;display:grid;grid-template-columns:200px 160px 1fr 120px;">
+      <span class="bird-sci">Dicaeum erythrorhynchos</span><span class="bird-com">Pale-billed Flowerpecker</span><span class="bird-fn">Fruit feeder · Seed disperser</span><span class="bird-hab">Fruiting trees</span>
+    </div>
+  </div>
+  <div class="infobox infobox-water">
+    <div class="infobox-lbl">Ecological Inference</div>
+    Seven indicator species confirm an active <strong>Dry Scrub Mosaic ecosystem</strong> — grassland, shrubland, pollinator habitat, and scattered woodland coexisting. This is a <strong>living ecological foundation</strong>, not degraded land. Most farmhouse developments spend years trying to recreate what this site already has.
+  </div>
+
+  <!-- Water Intelligence -->
+  <div class="panel-lbl" style="margin-bottom:12px;margin-top:22px;">WATER INTELLIGENCE · RAINFALL TO GROUNDWATER</div>
+  <div class="g2">
+    <div style="background:#fff;border:1px solid var(--rule2);padding:22px;">
+      <div style="text-align:center;padding:18px 0;border-bottom:1px solid var(--rule);">
+        <div style="font-family:'Space Mono',monospace;font-size:10px;letter-spacing:2px;color:var(--muted);margin-bottom:6px;">ANNUAL RAINFALL ENDOWMENT</div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:52px;font-weight:700;color:var(--water);line-height:1;">7.45</div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--water);">Crore Litres</div>
+        <div style="font-family:'Space Mono',monospace;font-size:9px;color:var(--muted);margin-top:6px;">93,772 m² × 800 mm = 74.5 Million Litres</div>
+      </div>
+      <div style="padding-top:16px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;padding:7px 0;border-bottom:1px solid var(--rule);">
+          <span style="color:var(--muted);">Conservative retention (30%)</span><span style="color:var(--green);font-weight:500;">~22 Million Litres</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:13px;padding:7px 0;border-bottom:1px solid var(--rule);">
+          <span style="color:var(--muted);">Good landscape design (60%)</span><span style="color:var(--green);font-weight:500;">~44 Million Litres</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:13.5px;padding:7px 0;font-weight:500;">
+          <span style="color:var(--green);">Target with integrated strategy</span><span style="color:var(--water);font-weight:700;">40–50 Million Litres</span>
+        </div>
+      </div>
+    </div>
+    <!-- Water cascade -->
+    <svg viewBox="0 0 340 230" style="width:100%;background:#fff;border:1px solid var(--rule2);display:block;">
+      <text x="14" y="18" font-family="monospace" font-size="9" fill="#7A7060" letter-spacing="1">WATERSHED CASCADE STRATEGY</text>
+      <!-- Nodes -->
+      <rect x="120" y="26" width="100" height="26" rx="2" fill="rgba(156,72,32,.12)" stroke="rgba(156,72,32,.4)" stroke-width="1"/>
+      <text x="170" y="42" font-size="10" fill="#9C4820" text-anchor="middle" font-family="serif">Rooftop &amp; Hardscape</text>
+      <line x1="170" y1="52" x2="170" y2="66" stroke="rgba(42,92,120,.5)" stroke-width="1.5" marker-end="url(#arr)"/>
+      <rect x="105" y="66" width="130" height="26" rx="2" fill="rgba(42,92,120,.1)" stroke="rgba(42,92,120,.4)" stroke-width="1"/>
+      <text x="170" y="82" font-size="10" fill="#2A5C78" text-anchor="middle" font-family="serif">Contour Swales</text>
+      <line x1="170" y1="92" x2="170" y2="106" stroke="rgba(42,92,120,.5)" stroke-width="1.5"/>
+      <rect x="105" y="106" width="130" height="26" rx="2" fill="rgba(42,92,120,.12)" stroke="rgba(42,92,120,.4)" stroke-width="1"/>
+      <text x="170" y="122" font-size="10" fill="#2A5C78" text-anchor="middle" font-family="serif">Bio-retention Filter</text>
+      <line x1="170" y1="132" x2="170" y2="146" stroke="rgba(42,92,120,.5)" stroke-width="1.5"/>
+      <rect x="105" y="146" width="130" height="26" rx="2" fill="rgba(42,92,120,.16)" stroke="rgba(42,92,120,.4)" stroke-width="1"/>
+      <text x="170" y="162" font-size="10" fill="#2A5C78" text-anchor="middle" font-family="serif">Farm Pond</text>
+      <line x1="170" y1="172" x2="170" y2="186" stroke="rgba(42,92,120,.5)" stroke-width="1.5"/>
+      <rect x="90" y="186" width="160" height="26" rx="2" fill="rgba(30,60,30,.12)" stroke="rgba(30,60,30,.4)" stroke-width="1"/>
+      <text x="170" y="202" font-size="10" fill="#1E3C1E" text-anchor="middle" font-family="serif" font-weight="bold">Groundwater Recharge</text>
+      <!-- Side annotations -->
+      <text x="14" y="82" font-size="8" fill="#2A5C78" font-family="monospace">Swale</text>
+      <text x="14" y="122" font-size="8" fill="#2A5C78" font-family="monospace">Filter</text>
+      <text x="14" y="162" font-size="8" fill="#2A5C78" font-family="monospace">Store</text>
+      <text x="14" y="202" font-size="8" fill="#1E3C1E" font-family="monospace">Sink</text>
+      <!-- Arrow marker -->
+      <defs><marker id="arr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="rgba(42,92,120,.5)"/></marker></defs>
+      <!-- kere note -->
+      <text x="14" y="222" font-size="8" fill="#7A7060" font-family="monospace">Inspired by Kolar's ancient Kere tank systems</text>
+    </svg>
+  </div>
+  <div class="infobox infobox-water" style="margin-top:14px;">
+    <div class="infobox-lbl">Groundwater Context</div>
+    Kolar district is classified as a <strong>critically over-exploited groundwater block</strong>. This makes recharge infrastructure an ethical and ecological obligation — not an optional design feature. The estate's water strategy directly addresses a regional resource crisis.
+  </div>
+</div>
+
+<!-- ── A3: CLIENT INTELLIGENCE ── -->
+<div id="a3" class="doc-section">
+  <div class="sec-hdr">
+    <span class="sec-ref">A3</span>
+    <h2 class="sec-title">Client Intelligence · Lifestyle Discovery Profile</h2>
+    <span class="sec-coord">LLD-v3.1 · June 2026</span>
+  </div>
+  <p class="lead">The Landscape Lifestyle Discovery Report identifies the Reddy family as a <strong>Wellness-Oriented Nature Family</strong> — a profile that is in unusual harmony with the ecological potential of this specific site.</p>
+  
+  <div class="g2" style="margin-bottom:20px;">
+    <!-- Scores chart -->
+    <div style="background:#fff;border:1px solid var(--rule2);padding:18px;">
+      <div class="panel-lbl" style="margin-bottom:12px;">PRIORITY LANDSCAPE VALUES (Scored out of 10)</div>
+      <svg viewBox="0 0 300 210" style="width:100%;display:block;">
+        <!-- Bars: label, score -->
+        <!-- Water Efficiency 10 -->
+        <rect x="2" y="8"  width="240" height="14" fill="rgba(42,92,120,.75)"/>
+        <text x="246" y="20" font-size="10" fill="#2A5C78" font-family="monospace">10</text>
+        <text x="0" y="36" font-size="9" fill="#7A7060">Water Efficiency</text>
+        <!-- Stormwater 10 -->
+        <rect x="2" y="40" width="240" height="14" fill="rgba(42,92,120,.75)"/>
+        <text x="246" y="52" font-size="10" fill="#2A5C78" font-family="monospace">10</text>
+        <text x="0" y="68" font-size="9" fill="#7A7060">Stormwater Management</text>
+        <!-- Heat Reduction 9 -->
+        <rect x="2" y="72" width="216" height="14" fill="rgba(156,72,32,.65)"/>
+        <text x="222" y="84" font-size="10" fill="#9C4820" font-family="monospace">9</text>
+        <text x="0" y="100" font-size="9" fill="#7A7060">Heat / Cooling</text>
+        <!-- Biodiversity 8 -->
+        <rect x="2" y="104" width="192" height="14" fill="rgba(74,124,58,.65)"/>
+        <text x="198" y="116" font-size="10" fill="#2E5C2E" font-family="monospace">8</text>
+        <text x="0" y="132" font-size="9" fill="#7A7060">Biodiversity</text>
+        <!-- Low Maintenance 8 -->
+        <rect x="2" y="136" width="192" height="14" fill="rgba(74,124,58,.55)"/>
+        <text x="198" y="148" font-size="10" fill="#2E5C2E" font-family="monospace">8</text>
+        <text x="0" y="164" font-size="9" fill="#7A7060">Low Maintenance</text>
+        <!-- Family Bonding 8 -->
+        <rect x="2" y="168" width="192" height="14" fill="rgba(180,134,30,.6)"/>
+        <text x="198" y="180" font-size="10" fill="#B4861E" font-family="monospace">8</text>
+        <text x="0" y="196" font-size="9" fill="#7A7060">Family Bonding</text>
+      </svg>
+    </div>
+    <div>
+      <div class="panel" style="margin-bottom:12px;">
+        <div class="panel-lbl">Priority Spaces (from LLD)</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;">
+          <span style="background:var(--green-lt);color:var(--green2);font-size:11.5px;padding:4px 9px;border:1px solid var(--rule2);">Arrival Experience</span>
+          <span style="background:var(--green-lt);color:var(--green2);font-size:11.5px;padding:4px 9px;border:1px solid var(--rule2);">Outdoor Dining</span>
+          <span style="background:var(--green-lt);color:var(--green2);font-size:11.5px;padding:4px 9px;border:1px solid var(--rule2);">Meditation Zone</span>
+          <span style="background:var(--green-lt);color:var(--green2);font-size:11.5px;padding:4px 9px;border:1px solid var(--rule2);">Kitchen Garden</span>
+          <span style="background:var(--green-lt);color:var(--green2);font-size:11.5px;padding:4px 9px;border:1px solid var(--rule2);">Entrance Court</span>
+          <span style="background:var(--green-lt);color:var(--green2);font-size:11.5px;padding:4px 9px;border:1px solid var(--rule2);">Sit-Out / Verandah</span>
+          <span style="background:var(--green-lt);color:var(--green2);font-size:11.5px;padding:4px 9px;border:1px solid var(--rule2);">Entertainment Lawn</span>
+          <span style="background:var(--green-lt);color:var(--green2);font-size:11.5px;padding:4px 9px;border:1px solid var(--rule2);">Backyard Garden</span>
+          <span style="background:var(--water-lt);color:var(--water);font-size:11.5px;padding:4px 9px;border:1px solid rgba(42,92,120,.2);">Poolside</span>
+          <span style="background:var(--gold-lt);color:var(--gold);font-size:11.5px;padding:4px 9px;border:1px solid rgba(180,134,30,.2);">Terrace Garden</span>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-lbl">Investment Profile</div>
+        <table class="data-tbl" style="margin-top:6px;">
+          <tr><td>Landscape Budget</td><td class="val">₹40–80 Lakhs</td></tr>
+          <tr><td>Annual Maintenance</td><td class="val">₹6–12 Lakhs</td></tr>
+          <tr><td>Phasing Preference</td><td class="val">All at once</td></tr>
+          <tr><td>Maturity Expectation</td><td class="val">1–2 years</td></tr>
+          <tr><td>Water Source</td><td class="val">Rainwater (no borewell dependency)</td></tr>
+          <tr><td>Gardener</td><td class="hi">None — low-maintenance critical</td></tr>
+          <tr><td>Irrigation</td><td class="val">Advise me (automated drip recommended)</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Convergence table -->
+  <div class="panel-lbl" style="margin-bottom:8px;">SITE–CLIENT CONVERGENCE · THE RARE ALIGNMENT</div>
+  <table class="comp-tbl">
+    <tr><th>Design Dimension</th><th style="background:var(--water);color:#fff;">What the Site Wants</th><th style="background:var(--green);color:#fff;">What the Client Wants</th></tr>
+    <tr><td>Water Strategy</td><td style="color:var(--water);">Recharge-first, distributed water system</td><td style="color:var(--green2);">Water efficiency 10/10, stormwater priority</td></tr>
+    <tr><td>Planting</td><td style="color:var(--water);">Native dryland ecology, low-water species</td><td style="color:var(--green2);">Low maintenance, native species-first</td></tr>
+    <tr><td>Lawn</td><td style="color:var(--water);">Minimal — grassland habitat preferred</td><td style="color:var(--green2);">Reduced mowable lawn footprint</td></tr>
+    <tr><td>Shade</td><td style="color:var(--water);">Mature canopy essential for thermal comfort</td><td style="color:var(--green2);">Heat reduction 9/10 priority</td></tr>
+    <tr><td>Productivity</td><td style="color:var(--water);">Existing orchards to be retained &amp; enhanced</td><td style="color:var(--green2);">Kitchen garden, food integration desired</td></tr>
+    <tr><td>Biodiversity</td><td style="color:var(--water);">7 ecological indicator species already present</td><td style="color:var(--green2);">Biodiversity 8/10, bird &amp; butterfly habitat</td></tr>
+    <tr><td>Economy</td><td style="color:var(--water);">Native systems reduce long-term OPEX</td><td style="color:var(--green2);">Reduce long-term operating costs</td></tr>
+  </table>
+</div>
+
+<!-- ── A4: STRATEGIC VALUE ── -->
+<div id="a4" class="doc-section">
+  <div class="sec-hdr">
+    <span class="sec-ref">A4</span>
+    <h2 class="sec-title">Strategic Value Creation Through Landscape Architecture</h2>
+    <span class="sec-coord">Four Value Dimensions</span>
+  </div>
+  <p>Landscape architecture at the estate scale is not a finishing layer applied after construction. It is the primary framework through which land is organised, water is managed, ecology is structured, and human experience is created. Our engagement generates value across four measurable dimensions.</p>
+  <div class="pillar-grid">
+    <div class="pillar" style="border-top-color:var(--water);">
+      <div class="p-icon">🌊</div>
+      <div class="p-head" style="color:var(--water);">Ecological Value</div>
+      <div class="p-body">Documented biodiversity gain. 7 species today — potential for 50–100 within 10 years through habitat design. Bird corridors, pollinator networks, wetland ecology, and soil carbon accumulation create a self-sustaining system.</div>
+    </div>
+    <div class="pillar" style="border-top-color:var(--soil);">
+      <div class="p-icon">🌅</div>
+      <div class="p-head" style="color:var(--soil);">Experiential Value</div>
+      <div class="p-body">Arrival through orchard canopy. Moonlight garden walks. Sunrise yoga by the pond. Seasonal transformation. Harvest experiences. Farm-to-table dining. Experiences that could only exist on this land.</div>
+    </div>
+    <div class="pillar" style="border-top-color:var(--green2);">
+      <div class="p-icon">📉</div>
+      <div class="p-head" style="color:var(--green2);">Operational Value</div>
+      <div class="p-body">Automated drip irrigation, native planting, biomass cycling, and rain-fed water systems deliver the target of zero-gardener maintenance. OPEX projected to be ₹5–10L/year from Year 5 onwards.</div>
+    </div>
+    <div class="pillar" style="border-top-color:var(--gold);">
+      <div class="p-icon">📈</div>
+      <div class="p-head" style="color:var(--gold);">Asset Value</div>
+      <div class="p-body">Mature orchard estates with ecological infrastructure, biodiversity, water security, and wellness amenities command significant premiums over conventional agricultural land. The estate appreciates as ecology matures.</div>
+    </div>
+  </div>
+
+  <!-- Performance targets -->
+  <div style="margin-top:22px;">
+    <div class="panel-lbl" style="margin-bottom:10px;">MEASURABLE PERFORMANCE TARGETS</div>
+    <table class="data-tbl">
+      <tr><th>KPI</th><th>Current Baseline</th><th>5-Year Target</th><th>10-Year Target</th></tr>
+      <tr><td>Organic Carbon (OC%)</td><td>0.42–0.56%</td><td class="val">0.7–0.9%</td><td class="ok">≥1.0%</td></tr>
+      <tr><td>Bird Species</td><td>7 indicator species</td><td class="val">30–50 species</td><td class="ok">60–100 species</td></tr>
+      <tr><td>Canopy Cover (%)</td><td>~40% (orchards)</td><td class="val">55–65%</td><td class="ok">≥70%</td></tr>
+      <tr><td>Rainfall Retained</td><td>~15–20%</td><td class="val">45–55%</td><td class="ok">≥60%</td></tr>
+      <tr><td>Annual OPEX</td><td>Est. ₹12–18L</td><td class="val">₹8–12L</td><td class="ok">₹5–10L</td></tr>
+      <tr><td>Irrigation Dependence</td><td>Borewell</td><td class="val">Rainwater 70%</td><td class="ok">Rainwater ≥90%</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- ── A5: WHY LANDSCAPE ARCHITECTURE ── -->
+<div id="a5" class="doc-section">
+  <div class="sec-hdr">
+    <span class="sec-ref">A5</span>
+    <h2 class="sec-title">Why Landscape Architecture, Not Conventional Landscaping</h2>
+    <span class="sec-coord">Defining the Distinction</span>
+  </div>
+  <table class="comp-tbl">
+    <tr><th>Dimension</th><th>Conventional Landscaping / Farmscaping</th><th>Landscape Architecture (GSD Approach)</th></tr>
+    <tr><td>Starting Point</td><td>Plant selection and layout</td><td>Site intelligence: hydrology, soil, ecology</td></tr>
+    <tr><td>Water</td><td>Decorative pond, borewell irrigation</td><td>Watershed engineering, recharge first</td></tr>
+    <tr><td>Plants</td><td>Nursery catalogue, ornamental preference</td><td>Ecological palette matched to site conditions</td></tr>
+    <tr><td>Ecology</td><td>Incidental — birds and butterflies "may come"</td><td>Designed habitat — measurable biodiversity targets</td></tr>
+    <tr><td>Soil</td><td>Import black soil, apply fertilizer</td><td>Soil regeneration programme, biomass cycling</td></tr>
+    <tr><td>OPEX</td><td>High — lawn, exotic plants, borewell</td><td>Declining — native systems become self-sustaining</td></tr>
+    <tr><td>Outcome</td><td>Aesthetic landscape — peaks at completion</td><td>Living system — improves every year</td></tr>
+    <tr><td>Time Horizon</td><td>3–5 years relevance</td><td>Multi-generational relevance</td></tr>
+    <tr><td>Legal / Technical</td><td>No formal documentation</td><td>Engineered drawings, BOQ, specifications</td></tr>
+    <tr><td>Value Trajectory</td><td>Depreciates with maintenance lapses</td><td>Appreciates as ecology matures</td></tr>
+  </table>
+  <div class="infobox infobox-gold" style="margin-top:18px;">
+    <div class="infobox-lbl">The Defining Shift</div>
+    A conventional landscaper asks: <strong>"What should we plant?"</strong><br>
+    Greenscape Designz asks: <strong>"What does this land want to become, and how do we accelerate that trajectory?"</strong>
+  </div>
+</div>
+
+<!-- ── A6: VISION ── -->
+<div id="a6" class="doc-section">
+  <div class="sec-hdr">
+    <span class="sec-ref">A6</span>
+    <h2 class="sec-title">Project Vision</h2>
+    <span class="sec-coord">The Living Watershed Orchard Estate</span>
+  </div>
+  <div style="background:var(--green);padding:24px 28px;margin-bottom:22px;">
+    <div style="font-family:'Space Mono',monospace;font-size:9px;letter-spacing:2px;color:rgba(196,166,46,.65);margin-bottom:10px;">VISION STATEMENT</div>
+    <p style="font-family:'Cormorant Garamond',serif;font-size:19px;font-style:italic;color:#F5F0E6;line-height:1.65;margin:0;">"A 23-acre Living Watershed Orchard Estate where 7.45 crore litres of annual rainfall, existing productive orchards, documented biodiversity, and 2.5 billion years of granite geology are woven into a resilient, beautiful, and deeply purposeful landscape that becomes more valuable — ecologically, economically, and experientially — with every passing year."</p>
+    <div style="font-family:'Space Mono',monospace;font-size:9px;color:rgba(196,166,46,.5);margin-top:14px;letter-spacing:1px;">— Greenscape Designz · Estate Vision · GSD/KOL/2026</div>
+  </div>
+
+  <div class="panel-lbl" style="margin-bottom:12px;">FIVE DESIGN PILLARS</div>
+  <div class="g3" style="gap:10px;margin-bottom:10px;">
+    <div class="panel-grn" style="border-top:3px solid var(--water);">
+      <div style="font-size:24px;margin-bottom:8px;">💧</div>
+      <div class="panel-title" style="color:var(--water);">Water Intelligence</div>
+      <p style="font-size:13px;margin:0;">Kere-inspired cascade from rooftop to aquifer. Every mm of rainfall is a design input, not a drainage problem. Target: 40–50 million litres retained annually.</p>
+    </div>
+    <div class="panel-grn" style="border-top:3px solid var(--green2);">
+      <div style="font-size:24px;margin-bottom:8px;">🌿</div>
+      <div class="panel-title">Native Ecology</div>
+      <p style="font-size:13px;margin:0;">Strengthen the existing scrub mosaic into a functioning biodiversity network. Plants chosen to attract specific birds, pollinators, and beneficial fauna already present on site.</p>
+    </div>
+    <div class="panel-grn" style="border-top:3px solid var(--gold);">
+      <div style="font-size:24px;margin-bottom:8px;">🌾</div>
+      <div class="panel-title" style="color:var(--gold);">Productive Landscape</div>
+      <p style="font-size:13px;margin:0;">Existing orchards — coconut, mango, guava, jamun, sugar apple, lemon, pomegranate — retained, enhanced, and enriched with understory biodiversity and soil regeneration.</p>
+    </div>
+    <div class="panel-grn" style="border-top:3px solid var(--soil);">
+      <div style="font-size:24px;margin-bottom:8px;">🧘</div>
+      <div class="panel-title" style="color:var(--soil);">Wellness Landscape</div>
+      <p style="font-size:13px;margin:0;">Sunrise courts, meditation groves, fragrant evening gardens, orchard walks, and water edge decks create an estate that is therapeutically rich in every season.</p>
+    </div>
+    <div class="panel-grn" style="border-top:3px solid var(--green);">
+      <div style="font-size:24px;margin-bottom:8px;">📅</div>
+      <div class="panel-title">Seasonal Drama</div>
+      <p style="font-size:13px;margin:0;">Designed for all four seasons of Kolar: April's heat, monsoon's transformation, post-monsoon biodiversity peak, and winter's harvest. The landscape changes — and deepens — across the year.</p>
+    </div>
+    <div class="panel-grn" style="border-top:3px solid #6A3E1A;">
+      <div style="font-size:24px;margin-bottom:8px;">🪨</div>
+      <div class="panel-title" style="color:#6A3E1A;">Geological Identity</div>
+      <p style="font-size:13px;margin:0;">Architecture and landscape rooted in Archean granite-gneiss heritage — 2.5 billion years of geological memory visible in every design element. Kolar, and nowhere else.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── A7: THREE SCOPE FRAMEWORK ── -->
+<div id="a7" class="doc-section">
+  <div class="sec-hdr">
+    <span class="sec-ref">A7</span>
+    <h2 class="sec-title">Three-Scope Design Framework</h2>
+    <span class="sec-coord">23 Acres / 20.5 Acres / 2.5 Acres</span>
+  </div>
+  <p>Our services are structured as three discrete, complementary scopes that together constitute a complete estate landscape strategy. Each scope is independently costed and deliverable, and each addresses a distinct spatial and functional layer of the estate.</p>
+
+  <!-- Scope overview diagram -->
+  <svg viewBox="0 0 690 120" style="width:100%;display:block;background:#fff;border:1px solid var(--rule2);margin-bottom:22px;">
+    <rect x="10" y="10" width="670" height="100" rx="3" fill="rgba(42,92,120,.06)" stroke="rgba(42,92,120,.3)" stroke-width="1.5"/>
+    <text x="350" y="24" font-family="monospace" font-size="8.5" fill="rgba(42,92,120,.7)" text-anchor="middle" letter-spacing="1">SCOPE 1 · 23 ACRES · LANDSCAPE ENGINEERING &amp; MASTERPLANNING</text>
+    <rect x="35" y="30" width="620" height="72" rx="3" fill="rgba(74,124,58,.07)" stroke="rgba(74,124,58,.3)" stroke-width="1.5"/>
+    <text x="350" y="44" font-family="monospace" font-size="8.5" fill="rgba(46,92,46,.7)" text-anchor="middle" letter-spacing="1">SCOPE 2 · 20.5 ACRES · FARM STRATEGIC ENGINEERING &amp; PLANTING SCHEME</text>
+    <rect x="220" y="52" width="250" height="42" rx="3" fill="rgba(180,134,30,.12)" stroke="rgba(180,134,30,.4)" stroke-width="1.5"/>
+    <text x="345" y="68" font-family="monospace" font-size="8.5" fill="rgba(140,100,14,.8)" text-anchor="middle" letter-spacing="1">SCOPE 3 · 2.5 ACRES</text>
+    <text x="345" y="82" font-family="monospace" font-size="7.5" fill="rgba(140,100,14,.65)" text-anchor="middle" letter-spacing="1">FARMHOUSE DETAILED DESIGN</text>
+    <!-- Area indicators -->
+    <text x="18" y="114" font-size="8" fill="rgba(42,92,120,.6)" font-family="monospace">23.06 Ac</text>
+    <text x="42" y="114" font-size="8" fill="rgba(46,92,46,.6)" font-family="monospace">20.5 Ac</text>
+    <text x="228" y="114" font-size="8" fill="rgba(140,100,14,.6)" font-family="monospace">2.5 Ac</text>
+  </svg>
+
+  <!-- Scope 1 -->
+  <div class="scope-card" style="margin-bottom:16px;border-top:3px solid var(--water);">
+    <div class="scope-card-hdr">
+      <div class="scope-num" style="background:var(--water);color:#fff;">1</div>
+      <div>
+        <div class="scope-tag" style="color:var(--water);">Scope 1 · Full Estate · 23.06 Acres</div>
+        <div class="scope-name" style="color:var(--water);">Landscape Engineering &amp; Masterplanning</div>
+        <div class="scope-area" style="color:var(--muted);">Site-wide systems, hydrology, structure, ecology and land use framework</div>
+      </div>
+    </div>
+    <div class="scope-card-body">
+      <div class="g2">
+        <div>
+          <div class="panel-lbl" style="margin-bottom:6px;">SERVICES</div>
+          <ul class="svc-list">
+            <li>Topographic interpretation and contour analysis from survey data</li>
+            <li>Watershed delineation and sub-catchment modelling across 23 acres</li>
+            <li>Landscape Masterplan framework — land use, zones, connectivity</li>
+            <li>Water engineering strategy: swale network, check dams, pond interconnection</li>
+            <li>Ecological corridor strategy and habitat zone allocation</li>
+            <li>Estate-wide trail and movement network design</li>
+            <li>Shelterbelt, boundary treatment and visual management plan</li>
+            <li>Site-wide phasing and implementation sequence</li>
+          </ul>
+        </div>
+        <div>
+          <div class="panel-lbl" style="margin-bottom:6px;">DELIVERABLES</div>
+          <div class="del-tags">
+            <span class="del-tag">Landscape Masterplan</span>
+            <span class="del-tag">Watershed Strategy Plan</span>
+            <span class="del-tag">Ecological Framework Plan</span>
+            <span class="del-tag">Land Use Allocation</span>
+            <span class="del-tag">Trail Network Plan</span>
+            <span class="del-tag">Water Engineering Report</span>
+            <span class="del-tag">Phasing Plan</span>
+            <span class="del-tag">Presentation Boards</span>
+          </div>
+          <div style="margin-top:14px;">
+            <div class="panel-lbl" style="margin-bottom:6px;">DURATION</div>
+            <div style="font-family:'Space Mono',monospace;font-size:11px;color:var(--water);">4–6 Weeks from Brief Confirmation</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scope 2 -->
+  <div class="scope-card" style="margin-bottom:16px;border-top:3px solid var(--green2);">
+    <div class="scope-card-hdr">
+      <div class="scope-num" style="background:var(--green2);color:#fff;">2</div>
+      <div>
+        <div class="scope-tag" style="color:var(--green2);">Scope 2 · Productive Farm · 20.5 Acres</div>
+        <div class="scope-name" style="color:var(--green2);">Strategic Farm Engineering &amp; Planting Scheme</div>
+        <div class="scope-area" style="color:var(--muted);">Existing orchard enhancement: soil, water, biodiversity, productivity — without disruption to existing agriculture</div>
+      </div>
+    </div>
+    <div class="scope-card-body">
+      <div class="g2">
+        <div>
+          <div class="panel-lbl" style="margin-bottom:6px;">SERVICES</div>
+          <ul class="svc-list">
+            <li>Orchard block enhancement strategy for all 7 existing crop varieties</li>
+            <li>Water-sensitive design within farm: micro-swales and recharge trenches between rows</li>
+            <li>Understory biodiversity planting schedule (pollinator + habitat species)</li>
+            <li>Soil regeneration programme: biomass species, green manures, mulching</li>
+            <li>Pollinator corridors connecting orchard blocks and water bodies</li>
+            <li>Bird habitat corridor design through farm landscape</li>
+            <li>Farm trail and interpretive signage design</li>
+            <li>Planting schedules, species sourcing strategy, nursery specification</li>
+            <li>Irrigation strategy for farm (drip + water harvesting integration)</li>
+          </ul>
+        </div>
+        <div>
+          <div class="panel-lbl" style="margin-bottom:6px;">DELIVERABLES</div>
+          <div class="del-tags">
+            <span class="del-tag">Farm Enhancement Plan</span>
+            <span class="del-tag">Orchard Understory Schedule</span>
+            <span class="del-tag">Soil Regeneration Programme</span>
+            <span class="del-tag">Pollinator Corridor Plan</span>
+            <span class="del-tag">Bird Habitat Strategy</span>
+            <span class="del-tag">Farm Water Design</span>
+            <span class="del-tag">Planting Schedule + BOQ</span>
+            <span class="del-tag">Irrigation Strategy</span>
+            <span class="del-tag">Trail Design</span>
+          </div>
+          <div style="margin-top:14px;">
+            <div class="panel-lbl" style="margin-bottom:6px;">DURATION</div>
+            <div style="font-family:'Space Mono',monospace;font-size:11px;color:var(--green2);">6–8 Weeks from Masterplan Approval</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scope 3 -->
+  <div class="scope-card" style="border-top:3px solid var(--gold);">
+    <div class="scope-card-hdr">
+      <div class="scope-num" style="background:var(--gold);color:#fff;">3</div>
+      <div>
+        <div class="scope-tag" style="color:var(--gold);">Scope 3 · Farmhouse Zone · 2.5 Acres</div>
+        <div class="scope-name" style="color:var(--gold);">Detailed Landscape Design — Farmhouse &amp; Lifestyle Zone</div>
+        <div class="scope-area" style="color:var(--muted);">Full detailed design of all landscape elements, amenities, hardscape, softscape, lighting and irrigation for the farmhouse lifestyle core</div>
+      </div>
+    </div>
+    <div class="scope-card-body">
+      <div class="g2">
+        <div>
+          <div class="panel-lbl" style="margin-bottom:6px;">SERVICES — LANDSCAPE ELEMENTS</div>
+          <ul class="svc-list">
+            <li>Arrival precinct — gate, drive, entrance court, arrival grove</li>
+            <li>Entrance forecourt and feature tree court</li>
+            <li>Main residence courtyard and verandah landscape</li>
+            <li>Family lawn and entertainment court</li>
+            <li>Outdoor dining terrace and barbecue court</li>
+            <li>Wellness garden — yoga deck, meditation grove, fragrant walk</li>
+            <li>Reflection pond / water feature design with ecological planting</li>
+            <li>Kitchen garden with structured beds, composting, potting</li>
+            <li>Night garden — moonlight-performing species, path lighting</li>
+            <li>Service area screening and boundary treatment</li>
+            <li>Hardscape design — paving, steps, retaining, edging</li>
+            <li>Material palette (natural stone, terracotta, timber, granite)</li>
+            <li>Landscape lighting design (low-level, ecological)</li>
+            <li>Drip irrigation system design (automated)</li>
+            <li>Drainage and surface water management</li>
+          </ul>
+        </div>
+        <div>
+          <div class="panel-lbl" style="margin-bottom:6px;">DELIVERABLES</div>
+          <div class="del-tags">
+            <span class="del-tag">Detailed Landscape Plan</span>
+            <span class="del-tag">Planting Plans</span>
+            <span class="del-tag">Hardscape Drawings</span>
+            <span class="del-tag">Sections + Elevations</span>
+            <span class="del-tag">Material Palette Board</span>
+            <span class="del-tag">Lighting Plan</span>
+            <span class="del-tag">Irrigation Design</span>
+            <span class="del-tag">Drainage Plan</span>
+            <span class="del-tag">Construction Details</span>
+            <span class="del-tag">Specifications</span>
+            <span class="del-tag">Full BOQ</span>
+            <span class="del-tag">Tender Package</span>
+            <span class="del-tag">3D Visualisations</span>
+            <span class="del-tag">Construction Advisory</span>
+          </div>
+          <div style="margin-top:14px;">
+            <div class="panel-lbl" style="margin-bottom:6px;">DURATION</div>
+            <div style="font-family:'Space Mono',monospace;font-size:11px;color:var(--gold);">8–10 Weeks from Concept Approval</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── A8: EXPERIENCE ZONES ── -->
+<div id="a8" class="doc-section">
+  <div class="sec-hdr">
+    <span class="sec-ref">A8</span>
+    <h2 class="sec-title">Key Landscape Experience Zones</h2>
+    <span class="sec-coord">Farmhouse 2.5-Acre Zone · Scope 3</span>
+  </div>
+  <div class="zone-row">
+    <div class="zone-num">1</div>
+    <div class="zone-content">
+      <div class="zone-name">The Arrival</div>
+      <div class="zone-body">A transitional sequence from rural road to estate — arriving through a canopy of Tamarind, Neem and Pongamia underplanted with native grasses. Boulder markers, simple stone paving, and a first glimpse of the farmhouse. No gate should be the first thing seen.</div>
+    </div>
+  </div>
+  <div class="zone-row">
+    <div class="zone-num" style="background:var(--gold);">2</div>
+    <div class="zone-content">
+      <div class="zone-name">Entrance Court &amp; Verandah Garden</div>
+      <div class="zone-body">A semi-formal court with feature Frangipani or Cassia, textured granite paving, and a fragrant sensory hedge. The verandah garden creates the primary outdoor living room — Tabebuia for colour, Vitex for bees, fragrant Clerodendrum for evenings.</div>
+    </div>
+  </div>
+  <div class="zone-row">
+    <div class="zone-num" style="background:var(--water);">3</div>
+    <div class="zone-content">
+      <div class="zone-name">Family Lawn &amp; Entertainment Court</div>
+      <div class="zone-body">A reduced-scale, manageable lawn bordered by native grasses and fruiting shrubs. Outdoor dining terrace with timber pergola and climbing plants. This is the social heart of the 2.5-acre zone — generous but not oversized.</div>
+    </div>
+  </div>
+  <div class="zone-row">
+    <div class="zone-num" style="background:var(--green2);">4</div>
+    <div class="zone-content">
+      <div class="zone-name">Wellness Garden — Yoga Deck &amp; Meditation Grove</div>
+      <div class="zone-body">A private, inward-looking zone of Peepal, Neem, and fragrant understory. Low timber deck for sunrise yoga. Stone seating within a grove of native trees selected for their meditative qualities — shade, silence, fragrance, and bird activity.</div>
+    </div>
+  </div>
+  <div class="zone-row">
+    <div class="zone-num" style="background:var(--soil);">5</div>
+    <div class="zone-content">
+      <div class="zone-name">Reflection Pond &amp; Bird Waterpoint</div>
+      <div class="zone-body">A designed water body with ecological edge planting — Lotus, Cyperus, and Typha — and a shallow bird bathing section. The primary wildlife magnet. Connected to the estate's recharge network so it fills naturally with monsoon runoff.</div>
+    </div>
+  </div>
+  <div class="zone-row">
+    <div class="zone-num" style="background:var(--green);">6</div>
+    <div class="zone-content">
+      <div class="zone-name">Kitchen Garden &amp; Orchard Gateway</div>
+      <div class="zone-body">Structured raised beds with seasonal vegetables, herbs, and medicinal plants. The entry point into the 20.5-acre farm — a design threshold where lifestyle landscape meets productive landscape. Moringa, curry leaf, drumstick, and edible hedgerows.</div>
+    </div>
+  </div>
+  <div class="zone-row" style="border-bottom:none;">
+    <div class="zone-num" style="background:var(--gold2);">7</div>
+    <div class="zone-content">
+      <div class="zone-name">Night Garden &amp; Moonlight Walk</div>
+      <div class="zone-body">White-flowering and fragrant species that perform at dusk and under moonlight — Millingtonia, Night Jasmine (Parijata), White Frangipani, Raat ki Rani. Low warm path lighting along a simple granite-paved loop. One of Kolar's most overlooked luxuries — the open sky at night.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ── A9: PLANT PALETTE ── -->
+<div id="a9" class="doc-section">
+  <div class="sec-hdr">
+    <span class="sec-ref">A9</span>
+    <h2 class="sec-title">Ecological Plant Palette</h2>
+    <span class="sec-coord">Selected for Kolar · Site-Specific · Low-OPEX</span>
+  </div>
+  <p>Every species selection is cross-referenced against four criteria: ecological suitability to Kolar's semi-arid conditions, soil compatibility with red granitic loam, function within the estate system (habitat, soil, water, food), and alignment with the client's aesthetic preferences.</p>
+
+  <div class="panel-lbl" style="margin-bottom:8px;">CANOPY TREES · 10–20 m · ECOLOGICAL BACKBONE</div>
+  <div style="border:1px solid var(--rule2);background:#fff;margin-bottom:16px;">
+    <div style="padding:8px 12px;background:var(--green);font-family:'Space Mono',monospace;font-size:8.5px;color:rgba(245,240,230,.8);letter-spacing:1px;display:grid;grid-template-columns:200px 140px 1fr;">
+      <span>Scientific Name</span><span>Common / Kannada</span><span>Ecological Role</span>
+    </div>
+    <div class="plant-row" style="padding:8px 12px;display:grid;grid-template-columns:200px 140px 1fr;">
+      <span class="plant-sci">Tamarindus indica</span><span class="plant-com">Tamarind · Hunase</span><span class="plant-fn">🦅 Bird food · 🌡 Deep shade · Edible pods · Long-lived anchor tree</span>
+    </div>
+    <div class="plant-row" style="padding:8px 12px;display:grid;grid-template-columns:200px 140px 1fr;background:var(--parch2);">
+      <span class="plant-sci">Pongamia pinnata</span><span class="plant-com">Honge · Pongam</span><span class="plant-fn">🐝 Pollinator · 🌱 Nitrogen fixer · Sunbird attractor · Biofuel potential</span>
+    </div>
+    <div class="plant-row" style="padding:8px 12px;display:grid;grid-template-columns:200px 140px 1fr;">
+      <span class="plant-sci">Ficus religiosa</span><span class="plant-com">Peepal · Ashvattha</span><span class="plant-fn">🦅 Keystone bird tree · 🌳 Deep roots · Continuous fruiting · Heritage species</span>
+    </div>
+    <div class="plant-row" style="padding:8px 12px;display:grid;grid-template-columns:200px 140px 1fr;background:var(--parch2);">
+      <span class="plant-sci">Ficus racemosa</span><span class="plant-com">Cluster Fig · Athi</span><span class="plant-fn">🦅 Highest bird value of all native trees · Water-side habitat · Continuous crop</span>
+    </div>
+    <div class="plant-row" style="padding:8px 12px;display:grid;grid-template-columns:200px 140px 1fr;">
+      <span class="plant-sci">Azadirachta indica</span><span class="plant-com">Neem · Bevu</span><span class="plant-fn">🦜 Nesting · 💊 Medicinal · Pest control · Deep shade</span>
+    </div>
+    <div class="plant-row" style="padding:8px 12px;display:grid;grid-template-columns:200px 140px 1fr;background:var(--parch2);">
+      <span class="plant-sci">Albizia amara</span><span class="plant-com">Indian Siris · Budda</span><span class="plant-fn">🌱 N-fixer · Feathery shade · Dryland specialist · Soil builder</span>
+    </div>
+  </div>
+
+  <div class="panel-lbl" style="margin-bottom:8px;">FLOWERING TREES &amp; SHRUBS · POLLINATOR + SENSORY LAYER</div>
+  <div style="border:1px solid var(--rule2);background:#fff;margin-bottom:16px;">
+    <div class="plant-row" style="padding:8px 12px;display:grid;grid-template-columns:200px 140px 1fr;">
+      <span class="plant-sci">Cassia fistula</span><span class="plant-com">Golden Shower · Kakke</span><span class="plant-fn">🦋 Butterfly host · 🌟 Dramatic spring bloom · Seasonal drama tree</span>
+    </div>
+    <div class="plant-row" style="padding:8px 12px;display:grid;grid-template-columns:200px 140px 1fr;background:var(--parch2);">
+      <span class="plant-sci">Bauhinia variegata</span><span class="plant-com">Mountain Ebony · Kanchan</span><span class="plant-fn">🐝 Bee attractor · Lavender flowers · Winter bloom · Excellent arrival tree</span>
+    </div>
+    <div class="plant-row" style="padding:8px 12px;display:grid;grid-template-columns:200px 140px 1fr;">
+      <span class="plant-sci">Wrightia tinctoria</span><span class="plant-com">Indrajao · Dudhi</span><span class="plant-fn">🦋 Key butterfly host (Tailored Jay) · White fragrant flowers</span>
+    </div>
+    <div class="plant-row" style="padding:8px 12px;display:grid;grid-template-columns:200px 140px 1fr;background:var(--parch2);">
+      <span class="plant-sci">Vitex negundo</span><span class="plant-com">Five-leaf Chaste · Lakki</span><span class="plant-fn">🐝 Native bee magnet · 💊 Medicinal · Purple flower spikes · Sunbird attractor</span>
+    </div>
+    <div class="plant-row" style="padding:8px 12px;display:grid;grid-template-columns:200px 140px 1fr;">
+      <span class="plant-sci">Millingtonia hortensis</span><span class="plant-com">Indian Cork Tree</span><span class="plant-fn">🌙 Night garden centrepiece · White fragrant flowers · Dusk experience</span>
+    </div>
+    <div class="plant-row" style="padding:8px 12px;display:grid;grid-template-columns:200px 140px 1fr;background:var(--parch2);">
+      <span class="plant-sci">Nyctanthes arbor-tristis</span><span class="plant-com">Parijata · Night Jasmine</span><span class="plant-fn">🌙 Iconic night fragrance · Dawn flowering · Sunbird attractor · Cultural significance</span>
+    </div>
+  </div>
+
+  <div class="panel-lbl" style="margin-bottom:8px;">HABITAT SHRUBS · BERRY + NECTAR LAYER · BIRD &amp; BUTTERFLY FOOD</div>
+  <div style="border:1px solid var(--rule2);background:#fff;margin-bottom:16px;">
+    <div class="plant-row" style="padding:8px 12px;display:grid;grid-template-columns:200px 140px 1fr;">
+      <span class="plant-sci">Carissa spinarum</span><span class="plant-com">Karonda · Karaunda</span><span class="plant-fn">🦅 Critical bird berry · Fruiting hedge · 12-month food source for Flowerpecker</span>
+    </div>
+    <div class="plant-row" style="padding:8px 12px;display:grid;grid-template-columns:200px 140px 1fr;background:var(--parch2);">
+      <span class="plant-sci">Clerodendrum paniculatum</span><span class="plant-com">Pagoda Flower</span><span class="plant-fn">✨ Sunbird magnet · Dense nectar source · Brilliant orange spikes</span>
+    </div>
+    <div class="plant-row" style="padding:8px 12px;display:grid;grid-template-columns:200px 140px 1fr;">
+      <span class="plant-sci">Hamelia patens</span><span class="plant-com">Firebush</span><span class="plant-fn">🐝🦋 Continuous flowering · Dual pollinator attractor · Berry for birds</span>
+    </div>
+  </div>
+
+  <div class="panel-lbl" style="margin-bottom:8px;">NATIVE GRASSES &amp; WETLAND · GROUND MATRIX + WATER EDGES</div>
+  <div style="background:#fff;border:1px solid var(--rule2);padding:12px;">
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <span style="border:1px solid var(--rule2);padding:5px 10px;font-size:12.5px;"><em>Vetiveria zizanioides</em> · Vetiver — slope + recharge</span>
+      <span style="border:1px solid var(--rule2);padding:5px 10px;font-size:12.5px;"><em>Heteropogon contortus</em> · Black Spear Grass — fire-adapted</span>
+      <span style="border:1px solid var(--rule2);padding:5px 10px;font-size:12.5px;"><em>Cymbopogon citratus</em> · Lemongrass — sensory + insect-repellent</span>
+      <span style="border:1px solid var(--rule2);padding:5px 10px;font-size:12.5px;"><em>Nymphaea</em> spp. · Water Lily — pond ecology</span>
+      <span style="border:1px solid var(--rule2);padding:5px 10px;font-size:12.5px;"><em>Nelumbo nucifera</em> · Lotus — spiritual + ecological</span>
+      <span style="border:1px solid var(--rule2);padding:5px 10px;font-size:12.5px;"><em>Typha angustifolia</em> · Bulrush — wetland habitat</span>
+      <span style="border:1px solid var(--rule2);padding:5px 10px;font-size:12.5px;"><em>Cyperus</em> spp. · Sedge — water edge structure</span>
+    </div>
+  </div>
+</div>
+
+<!-- ── A10: DELIVERABLES MATRIX ── -->
+<div id="a10" class="doc-section">
+  <div class="sec-hdr">
+    <span class="sec-ref">A10</span>
+    <h2 class="sec-title">Deliverables Summary Matrix</h2>
+    <span class="sec-coord">By Scope · All Three Scopes</span>
+  </div>
+  <table class="del-matrix">
+    <tr>
+      <th>Deliverable</th>
+      <th>Scope 1<br>23 Acres</th>
+      <th>Scope 2<br>20.5 Acres</th>
+      <th>Scope 3<br>2.5 Acres</th>
+    </tr>
+    <tr><td>Landscape Masterplan (Site-wide)</td><td class="check">✓</td><td class="dash">—</td><td class="dash">—</td></tr>
+    <tr><td>Watershed &amp; Water Engineering Plan</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td></tr>
+    <tr><td>Ecological Framework &amp; Corridor Plan</td><td class="check">✓</td><td class="check">✓</td><td class="dash">—</td></tr>
+    <tr><td>Orchard Enhancement &amp; Farm Plan</td><td class="dash">—</td><td class="check">✓</td><td class="dash">—</td></tr>
+    <tr><td>Soil Regeneration Programme</td><td class="dash">—</td><td class="check">✓</td><td class="check">✓</td></tr>
+    <tr><td>Biodiversity / Pollinator Corridor</td><td class="check">✓</td><td class="check">✓</td><td class="dash">—</td></tr>
+    <tr><td>Farm Trail Design</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td></tr>
+    <tr><td>Detailed Farmhouse Landscape Plan</td><td class="dash">—</td><td class="dash">—</td><td class="check">✓</td></tr>
+    <tr><td>Hardscape Drawings &amp; Details</td><td class="dash">—</td><td class="dash">—</td><td class="check">✓</td></tr>
+    <tr><td>Materials Palette Board</td><td class="dash">—</td><td class="dash">—</td><td class="check">✓</td></tr>
+    <tr><td>Planting Plans</td><td class="dash">—</td><td class="check">✓</td><td class="check">✓</td></tr>
+    <tr><td>Landscape Lighting Design</td><td class="dash">—</td><td class="dash">—</td><td class="check">✓</td></tr>
+    <tr><td>Irrigation System Design (Drip)</td><td class="dash">—</td><td class="check">✓</td><td class="check">✓</td></tr>
+    <tr><td>Bill of Quantities (BOQ)</td><td class="dash">—</td><td class="check">✓</td><td class="check">✓</td></tr>
+    <tr><td>Technical Specifications</td><td class="dash">—</td><td class="check">✓</td><td class="check">✓</td></tr>
+    <tr><td>3D Visualisations</td><td class="dash">—</td><td class="dash">—</td><td class="check">✓</td></tr>
+    <tr><td>Presentation Boards (Client)</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td></tr>
+  </table>
+</div>
+
+<!-- ── A11: WHY GSD ── -->
+<div id="a11" class="doc-section">
+  <div class="sec-hdr">
+    <span class="sec-ref">A11</span>
+    <h2 class="sec-title">Why Partner with Greenscape Designz</h2>
+    <span class="sec-coord">Credentials · Approach · Commitment</span>
+  </div>
+  <div class="g2">
+    <div>
+      <div class="panel" style="margin-bottom:14px;">
+        <div class="panel-lbl">Principal Landscape Architect</div>
+        <div class="panel-title">Anirban Pal</div>
+        <table class="data-tbl" style="margin-top:6px;">
+          <tr><td>Qualification</td><td>B.Arch (Landscape), SPA New Delhi, 2001</td></tr>
+          <tr><td>Architecture</td><td>B.Arch, 1998</td></tr>
+          <tr><td>Experience</td><td>25+ Years Landscape Architecture</td></tr>
+          <tr><td>International</td><td>Parsons MENA, Abu Dhabi &amp; Doha (2008–2018)</td></tr>
+          <tr><td>Specialisation</td><td>Ecological Design, SuDS, Urban Biodiversity, Riparian Restoration</td></tr>
+          <tr><td>Proprietary Frameworks</td><td>ILI™, GDHI™, LSPI™, BioIntel, Carbon Ledger™, Water Ledger™</td></tr>
+        </table>
+      </div>
+      <div class="panel">
+        <div class="panel-lbl">Studio · Greenscape Designz</div>
+        <p style="font-size:13.5px;margin-bottom:8px;color:var(--mid);">A Bengaluru-based landscape architecture and ecological design studio delivering intelligence-led, performance-driven landscape solutions for residential estates, urban biodiversity projects, and institutional landscapes across India.</p>
+        <p style="font-size:13px;color:var(--muted);margin:0;">SG Palya, Bengaluru · greenscapedesignz@gmail.com · +91 88613 17426</p>
+      </div>
+    </div>
+    <div>
+      <div class="panel-grn">
+        <div class="panel-lbl">What Differentiates This Engagement</div>
+        <ul class="svc-list">
+          <li>Intelligence-first — site analysis precedes design, every time</li>
+          <li>Performance metrics — biodiversity, water, OPEX all measurable</li>
+          <li>Systems thinking — water, soil, ecology and experience as one framework</li>
+          <li>Local specificity — designed for Kolar, not adapted from elsewhere</li>
+          <li>WSUD / SuDS competence — water-sensitive design at estate scale</li>
+          <li>Ecological expertise — native species, habitat design, biodiversity management</li>
+          <li>Resiliency orientation — OPEX reduction and long-term land value creation</li>
+          <li>Full documentation — engineered drawings, BOQ, specification, tender support</li>
+          <li>Principal involvement — Anirban Pal leads all design decisions personally</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════ PART B ════════════════════════════ -->
+<div id="part-b" class="part-divider">
+  <div class="pd-tag">Part B</div>
+  <div class="pd-title">Commercial Proposal</div>
+  <div class="pd-sub">Professional Fee Schedule · Payment Terms · Validity</div>
+</div>
+
+<div class="part-b-wrap">
+  <div class="sec-hdr">
+    <span class="sec-ref">GSD/KOL/2026/001-B</span>
+    <h2 class="sec-title">Professional Fee Schedule</h2>
+    <span class="sec-coord">Chandra Reddy &amp; Family Farm Estate · Kolar</span>
+  </div>
+  <p style="margin-bottom:28px;color:var(--mid);font-size:14.5px;">The following professional fees are proposed for the delivery of landscape architecture services across the three scopes defined in Part A. All amounts are exclusive of applicable GST. Site travel, survey coordination, and third-party technical costs are billed separately as disbursements at actuals.</p>
+
+  <!-- Scope fees -->
+  <div class="fee-section">
+    <div class="fee-section-title">Scope-wise Professional Fees</div>
+    <div class="fee-row">
+      <div>
+        <div class="fee-label"><strong>Scope 1 — Landscape Engineering &amp; Masterplanning</strong></div>
+        <div class="fee-note">Full 23 Acres · Masterplan, Watershed Strategy, Ecological Framework, Phasing Plan</div>
+      </div>
+      <input type="text" class="fee-input" placeholder="₹ ___________">
+    </div>
+    <div class="fee-row">
+      <div>
+        <div class="fee-label"><strong>Scope 2 — Strategic Farm Engineering &amp; Planting Scheme</strong></div>
+        <div class="fee-note">20.5 Acres Farm · Enhancement, Biodiversity, Soil Programme, Irrigation, BOQ</div>
+      </div>
+      <input type="text" class="fee-input" placeholder="₹ ___________">
+    </div>
+    <div class="fee-row">
+      <div>
+        <div class="fee-label"><strong>Scope 3 — Detailed Landscape Design, Farmhouse Zone</strong></div>
+        <div class="fee-note">2.5 Acres · Full detailed design, hardscape, planting, lighting, irrigation, BOQ, 3D</div>
+      </div>
+      <input type="text" class="fee-input" placeholder="₹ ___________">
+    </div>
+    <div class="fee-total">
+      <div class="fee-total-lbl">Total Professional Fee (Excl. GST)</div>
+      <input type="text" class="fee-total-input" placeholder="₹ ___________________">
+    </div>
+    <div style="font-size:12px;color:var(--muted);margin-top:6px;font-style:italic;">GST @ 18% applicable on professional fees · Disbursements billed at actuals</div>
+  </div>
+
+  <!-- Construction Advisory -->
+  <div class="fee-section">
+    <div class="fee-section-title">Construction Phase Advisory</div>
+    <div class="fee-row">
+      <div>
+        <div class="fee-label"><strong>Monthly Retainer — Site Advisory, Quality Audits &amp; Design Compliance</strong></div>
+        <div class="fee-note">Minimum 6 site visits per month · Progress reports · Contractor coordination</div>
+      </div>
+      <input type="text" class="fee-input" placeholder="₹ _____ / month">
+    </div>
+    <div class="fee-row">
+      <div>
+        <div class="fee-label"><em>Alternative: Percentage of Landscape Works Value</em></div>
+        <div class="fee-note">Applicable on total landscape contractor billing · Inclusive of all site visits</div>
+      </div>
+      <input type="text" class="fee-input" placeholder="______ %">
+    </div>
+  </div>
+
+  <!-- Payment milestones -->
+  <div class="fee-section">
+    <div class="fee-section-title">Suggested Payment Milestones</div>
+    <table class="milestone-tbl">
+      <tr><th>Milestone</th><th>Scope</th><th>% of Scope Fee</th><th>Amount</th></tr>
+      <tr>
+        <td>On Appointment &amp; Brief Confirmation</td>
+        <td>All Scopes</td>
+        <td>25%</td>
+        <td><input type="text" class="m-input" placeholder="₹ ___________"></td>
+      </tr>
+      <tr>
+        <td>On Submission of Concept Masterplan</td>
+        <td>Scope 1</td>
+        <td>50%</td>
+        <td><input type="text" class="m-input" placeholder="₹ ___________"></td>
+      </tr>
+      <tr>
+        <td>On Approval of Masterplan</td>
+        <td>Scope 1</td>
+        <td>25%</td>
+        <td><input type="text" class="m-input" placeholder="₹ ___________"></td>
+      </tr>
+      <tr>
+        <td>On Submission of Farm Enhancement Plans</td>
+        <td>Scope 2</td>
+        <td>50%</td>
+        <td><input type="text" class="m-input" placeholder="₹ ___________"></td>
+      </tr>
+      <tr>
+        <td>On Approval of Farm Plans</td>
+        <td>Scope 2</td>
+        <td>25%</td>
+        <td><input type="text" class="m-input" placeholder="₹ ___________"></td>
+      </tr>
+      <tr>
+        <td>On Submission of Detailed Farmhouse Design</td>
+        <td>Scope 3</td>
+        <td>40%</td>
+        <td><input type="text" class="m-input" placeholder="₹ ___________"></td>
+      </tr>
+      <tr>
+        <td>On Submission of Construction Documentation</td>
+        <td>Scope 3</td>
+        <td>25%</td>
+        <td><input type="text" class="m-input" placeholder="₹ ___________"></td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="terms-box">
+    <div style="font-family:'Space Mono',monospace;font-size:9px;letter-spacing:1.5px;color:var(--gold);margin-bottom:8px;">TERMS &amp; CONDITIONS</div>
+    <p style="margin-bottom:8px;">1. All fees are exclusive of GST at applicable rates. GST will be charged as per prevailing government regulations.</p>
+    <p style="margin-bottom:8px;">2. Disbursements including travel, accommodation, survey coordination, drone photography, and third-party technical reports will be billed at actuals with supporting documentation.</p>
+    <p style="margin-bottom:8px;">3. Revisions beyond two rounds per stage will be charged at ₹___/hour (to be agreed at appointment). Each stage includes two complete design iterations.</p>
+    <p style="margin-bottom:8px;">4. Design rights and intellectual property, including all drawings, plans, specifications, and documents, remain the property of Greenscape Designz until all fees are paid in full.</p>
+    <p style="margin-bottom:0;">5. This proposal assumes all scopes will be executed together. If scopes are separated or phased, individual scope fees may be revised accordingly.</p>
+  </div>
+
+  <div class="validity-strip">
+    <div class="validity-text">PROPOSAL VALIDITY · GSD/KOL/2026/001</div>
+    <div class="validity-date">Valid 30 Days from Date of Issue · Expires 15 July 2026</div>
+  </div>
+
+  <!-- Acceptance block -->
+  <div style="background:#fff;border:1px solid var(--rule2);padding:24px;margin-top:20px;">
+    <div style="font-family:'Space Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--muted);margin-bottom:18px;">CLIENT ACCEPTANCE</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;">
+      <div>
+        <div style="border-bottom:1.5px solid var(--green);margin-bottom:6px;height:36px;"></div>
+        <div style="font-size:12px;color:var(--muted);">Signature · Mr. Lohith Reddy</div>
+        <div style="font-size:12px;color:var(--muted);">Chandra Reddy &amp; Family Farm Estate</div>
+      </div>
+      <div>
+        <div style="border-bottom:1.5px solid var(--green);margin-bottom:6px;height:36px;"></div>
+        <div style="font-size:12px;color:var(--muted);">Date of Acceptance</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════ PART C ════════════════════════════ -->
+<div id="part-c" class="part-divider">
+  <div class="pd-tag">Part C</div>
+  <div class="pd-title">Concept Presentation Board</div>
+  <div class="pd-sub">Estate Intelligence · Design Framework · Strategy Diagrams</div>
+</div>
+
+<!-- C1: SITE INTELLIGENCE BOARD -->
+<div class="board-white">
+  <div class="sec-hdr">
+    <span class="sec-ref">C1</span>
+    <h2 class="sec-title">Estate Intelligence Board</h2>
+    <span class="sec-coord">23 Acres · Kolar · Verified Data</span>
+  </div>
+  <div class="g4" style="margin-bottom:20px;">
+    <div class="stat-box"><div class="stat-val" style="color:var(--water);">7.45 Cr</div><div class="stat-unit">Litres / Year</div><div class="stat-sub">Annual Rainfall Endowment</div></div>
+    <div class="stat-box"><div class="stat-val">7</div><div class="stat-unit">Bird Species</div><div class="stat-sub">Documented · Indicator Ecology</div></div>
+    <div class="stat-box"><div class="stat-val" style="color:var(--soil);">0.47%</div><div class="stat-unit">Avg Organic Carbon</div><div class="stat-sub">Target: 1.0% · Biological only</div></div>
+    <div class="stat-box"><div class="stat-val">850 m</div><div class="stat-unit">Elevation ASL</div><div class="stat-sub">Kolar Plateau · Semi-arid</div></div>
+  </div>
+
+  <!-- Simplified Site Plan -->
+  <div class="panel-lbl" style="margin-bottom:10px;">ESTATE ZONE CONCEPT PLAN · THREE SCOPES</div>
+  <svg viewBox="0 0 690 460" style="width:100%;background:#fff;border:1px solid var(--rule2);display:block;margin-bottom:20px;">
+    <!-- Site boundary -->
+    <rect x="40" y="20" width="610" height="420" rx="2" fill="rgba(245,240,230,.8)" stroke="rgba(30,60,30,.5)" stroke-width="2"/>
+    
+    <!-- North arrow -->
+    <text x="628" y="42" font-family="monospace" font-size="10" fill="#7A7060">N↑</text>
+    
+    <!-- Background orchard pattern throughout -->
+    <defs>
+      <pattern id="orch2" x="0" y="0" width="30" height="30" patternUnits="userSpaceOnUse">
+        <circle cx="15" cy="15" r="5.5" fill="rgba(74,124,58,.18)"/>
+      </pattern>
+    </defs>
+    <rect x="42" y="22" width="606" height="416" fill="url(#orch2)"/>
+    
+    <!-- SCOPE 1 label (full estate) -->
+    <text x="340" y="42" font-family="monospace" font-size="8" fill="rgba(42,92,120,.5)" text-anchor="middle" letter-spacing="1">SCOPE 1 · LANDSCAPE ENGINEERING &amp; MASTERPLANNING · 23 ACRES</text>
+    
+    <!-- Scope 2: farm area (most of estate) -->
+    <rect x="55" y="55" width="580" height="310" rx="2" fill="rgba(74,124,58,.08)" stroke="rgba(74,124,58,.4)" stroke-width="1.5" stroke-dasharray="6,3"/>
+    <text x="340" y="72" font-family="monospace" font-size="8" fill="rgba(46,92,46,.55)" text-anchor="middle" letter-spacing="1">SCOPE 2 · FARM STRATEGIC ENHANCEMENT · 20.5 ACRES</text>
+    
+    <!-- Orchard blocks labelled -->
+    <!-- Coconut (NW) -->
+    <rect x="65" y="80" width="140" height="90" fill="rgba(74,124,58,.2)" stroke="rgba(74,124,58,.5)" stroke-width="1"/>
+    <text x="135" y="122" font-size="10" fill="#2E5C2E" text-anchor="middle" font-family="serif">Coconut</text>
+    <text x="135" y="136" font-size="8.5" fill="#7A7060" text-anchor="middle" font-family="monospace">EXISTING</text>
+    
+    <!-- Mango (NE) -->
+    <rect x="230" y="80" width="150" height="80" fill="rgba(74,124,58,.2)" stroke="rgba(74,124,58,.5)" stroke-width="1"/>
+    <text x="305" y="117" font-size="10" fill="#2E5C2E" text-anchor="middle" font-family="serif">Mango</text>
+    <text x="305" y="131" font-size="8.5" fill="#7A7060" text-anchor="middle" font-family="monospace">EXISTING</text>
+    
+    <!-- Guava -->
+    <rect x="405" y="80" width="120" height="90" fill="rgba(74,124,58,.18)" stroke="rgba(74,124,58,.45)" stroke-width="1"/>
+    <text x="465" y="122" font-size="10" fill="#2E5C2E" text-anchor="middle" font-family="serif">Guava</text>
+    
+    <!-- Jamun -->
+    <rect x="65" y="185" width="130" height="85" fill="rgba(74,124,58,.15)" stroke="rgba(74,124,58,.4)" stroke-width="1"/>
+    <text x="130" y="227" font-size="10" fill="#2E5C2E" text-anchor="middle" font-family="serif">Jamun</text>
+    
+    <!-- Sugar Apple -->
+    <rect x="215" y="175" width="120" height="80" fill="rgba(74,124,58,.15)" stroke="rgba(74,124,58,.4)" stroke-width="1"/>
+    <text x="275" y="215" font-size="10" fill="#2E5C2E" text-anchor="middle" font-family="serif">Sugar Apple</text>
+    
+    <!-- Lemon -->
+    <rect x="355" y="185" width="100" height="80" fill="rgba(74,124,58,.15)" stroke="rgba(74,124,58,.4)" stroke-width="1"/>
+    <text x="405" y="225" font-size="10" fill="#2E5C2E" text-anchor="middle" font-family="serif">Lemon</text>
+    
+    <!-- Pomegranate -->
+    <rect x="475" y="175" width="105" height="80" fill="rgba(74,124,58,.15)" stroke="rgba(74,124,58,.4)" stroke-width="1"/>
+    <text x="528" y="215" font-size="10" fill="#2E5C2E" text-anchor="middle" font-family="serif">Pomegranate</text>
+    
+    <!-- Water bodies: existing ponds -->
+    <ellipse cx="130" cy="310" rx="45" ry="22" fill="rgba(42,92,120,.35)" stroke="rgba(42,92,120,.6)" stroke-width="1.5"/>
+    <text x="130" y="314" font-size="9" fill="#2A5C78" text-anchor="middle" font-family="monospace">POND A</text>
+    
+    <ellipse cx="445" cy="305" rx="38" ry="18" fill="rgba(42,92,120,.3)" stroke="rgba(42,92,120,.55)" stroke-width="1.5"/>
+    <text x="445" y="309" font-size="9" fill="#2A5C78" text-anchor="middle" font-family="monospace">POND B</text>
+    
+    <!-- Swale lines -->
+    <path d="M 55,258 Q 150,248 250,258 Q 350,268 450,258 Q 550,248 635,258" fill="none" stroke="rgba(42,92,120,.4)" stroke-width="1.5" stroke-dasharray="5,3"/>
+    <path d="M 55,285 Q 155,278 260,285 Q 360,292 460,285 Q 555,278 635,285" fill="none" stroke="rgba(42,92,120,.3)" stroke-width="1" stroke-dasharray="4,4"/>
+    
+    <!-- Pollinator corridors -->
+    <path d="M 135,175 L 135,260" fill="none" stroke="rgba(180,134,30,.4)" stroke-width="2" stroke-dasharray="3,3"/>
+    <path d="M 305,160 L 305,255" fill="none" stroke="rgba(180,134,30,.4)" stroke-width="2" stroke-dasharray="3,3"/>
+    <path d="M 405,170 L 405,255" fill="none" stroke="rgba(180,134,30,.4)" stroke-width="2" stroke-dasharray="3,3"/>
+    
+    <!-- SCOPE 3: Farmhouse zone (bottom) -->
+    <rect x="200" y="375" width="290" height="58" rx="2" fill="rgba(180,134,30,.15)" stroke="rgba(180,134,30,.6)" stroke-width="2"/>
+    <text x="345" y="398" font-family="monospace" font-size="8" fill="rgba(140,100,14,.8)" text-anchor="middle" letter-spacing="1">SCOPE 3 · FARMHOUSE LIFESTYLE ZONE · 2.5 AC</text>
+    <!-- Farmhouse zones within -->
+    <rect x="208" y="402" width="68" height="24" fill="rgba(180,134,30,.2)" stroke="rgba(180,134,30,.4)" stroke-width="1"/>
+    <text x="242" y="418" font-size="7.5" fill="#8C640E" text-anchor="middle">ARRIVAL</text>
+    <rect x="282" y="402" width="60" height="24" fill="rgba(180,134,30,.2)" stroke="rgba(180,134,30,.4)" stroke-width="1"/>
+    <text x="312" y="418" font-size="7.5" fill="#8C640E" text-anchor="middle">HOUSE</text>
+    <rect x="348" y="402" width="60" height="24" fill="rgba(180,134,30,.2)" stroke="rgba(180,134,30,.4)" stroke-width="1"/>
+    <text x="378" y="418" font-size="7.5" fill="#8C640E" text-anchor="middle">WELLNESS</text>
+    <rect x="414" y="402" width="68" height="24" fill="rgba(42,92,120,.15)" stroke="rgba(42,92,120,.35)" stroke-width="1"/>
+    <text x="448" y="418" font-size="7.5" fill="#2A5C78" text-anchor="middle">POND/ECOL</text>
+    
+    <!-- Trail network -->
+    <path d="M 345,370 L 345,338 Q 345,290 200,285 Q 100,280 65,310" fill="none" stroke="rgba(156,72,32,.35)" stroke-width="1.5"/>
+    <path d="M 345,338 Q 450,310 550,295" fill="none" stroke="rgba(156,72,32,.35)" stroke-width="1.5"/>
+    
+    <!-- Legend -->
+    <rect x="50" y="388" width="12" height="10" fill="rgba(74,124,58,.3)" stroke="rgba(74,124,58,.5)" stroke-width="1"/>
+    <text x="67" y="397" font-size="8" fill="#7A7060" font-family="monospace">Existing Orchard</text>
+    <rect x="50" y="405" width="12" height="10" fill="rgba(42,92,120,.3)" stroke="rgba(42,92,120,.5)" stroke-width="1"/>
+    <text x="67" y="414" font-size="8" fill="#7A7060" font-family="monospace">Water Body</text>
+    <line x1="50" y1="427" x2="62" y2="427" stroke="rgba(180,134,30,.5)" stroke-width="2" stroke-dasharray="3,2"/>
+    <text x="67" y="430" font-size="8" fill="#7A7060" font-family="monospace">Pollinator Corridor</text>
+    <line x1="50" y1="442" x2="62" y2="442" stroke="rgba(42,92,120,.4)" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="67" y="445" font-size="8" fill="#7A7060" font-family="monospace">Swale / Recharge</text>
+    
+    <!-- Scale -->
+    <line x1="540" y1="448" x2="625" y2="448" stroke="#7A7060" stroke-width="1.5"/>
+    <line x1="540" y1="444" x2="540" y2="452" stroke="#7A7060" stroke-width="1.5"/>
+    <line x1="625" y1="444" x2="625" y2="452" stroke="#7A7060" stroke-width="1.5"/>
+    <text x="582" y="443" font-size="8" fill="#7A7060" text-anchor="middle" font-family="monospace">Approx. Scale</text>
+  </svg>
+</div>
+
+<!-- C2: ECOLOGY & WATER BOARD -->
+<div class="board-white">
+  <div class="sec-hdr">
+    <span class="sec-ref">C2</span>
+    <h2 class="sec-title">Ecology Strategy &amp; Water Intelligence</h2>
+    <span class="sec-coord">Biodiversity Targets · Watershed Cascade</span>
+  </div>
+  
+  <!-- Vegetation section -->
+  <div class="panel-lbl" style="margin-bottom:10px;">ECOLOGICAL VEGETATION SECTION · FARM ZONE</div>
+  <svg viewBox="0 0 690 200" style="width:100%;background:#fff;border:1px solid var(--rule2);display:block;margin-bottom:20px;">
+    <!-- Ground -->
+    <rect x="0" y="152" width="690" height="48" fill="rgba(118,58,36,.3)"/>
+    <line x1="0" y1="152" x2="690" y2="152" stroke="rgba(155,90,52,.35)" stroke-width="1"/>
+    <!-- Zone separators -->
+    <line x1="130" y1="10" x2="130" y2="160" stroke="rgba(196,166,46,.1)" stroke-width="1" stroke-dasharray="3,4"/>
+    <line x1="300" y1="10" x2="300" y2="160" stroke="rgba(196,166,46,.1)" stroke-width="1" stroke-dasharray="3,4"/>
+    <line x1="460" y1="10" x2="460" y2="160" stroke="rgba(196,166,46,.1)" stroke-width="1" stroke-dasharray="3,4"/>
+    <line x1="580" y1="10" x2="580" y2="160" stroke="rgba(196,166,46,.1)" stroke-width="1" stroke-dasharray="3,4"/>
+    <!-- Zone labels -->
+    <text x="65"  y="180" font-size="8" fill="rgba(255,255,255,.5)" text-anchor="middle" font-family="monospace">SCRUB EDGE</text>
+    <text x="215" y="180" font-size="8" fill="rgba(255,255,255,.5)" text-anchor="middle" font-family="monospace">ORCHARD</text>
+    <text x="380" y="180" font-size="8" fill="rgba(255,255,255,.5)" text-anchor="middle" font-family="monospace">FARMHOUSE</text>
+    <text x="520" y="180" font-size="8" fill="rgba(255,255,255,.5)" text-anchor="middle" font-family="monospace">POND EDGE</text>
+    <text x="635" y="180" font-size="8" fill="rgba(255,255,255,.5)" text-anchor="middle" font-family="monospace">MEADOW</text>
+    <!-- Trees: SCRUB -->
+    <ellipse cx="40" cy="130" rx="22" ry="16" fill="rgba(74,124,58,.55)"/>
+    <rect x="39" y="140" width="3" height="12" fill="rgba(72,52,34,.6)"/>
+    <ellipse cx="90" cy="122" rx="26" ry="18" fill="rgba(68,115,52,.5)"/>
+    <rect x="89" y="134" width="3" height="18" fill="rgba(72,52,34,.6)"/>
+    <!-- Trees: ORCHARD -->
+    <ellipse cx="165" cy="68" rx="36" ry="28" fill="rgba(72,110,48,.65)"/>
+    <rect x="163" y="90" width="5" height="62" fill="rgba(72,52,34,.65)"/>
+    <ellipse cx="245" cy="78" rx="30" ry="24" fill="rgba(68,102,45,.6)"/>
+    <rect x="243" y="98" width="4" height="54" fill="rgba(72,52,34,.6)"/>
+    <ellipse cx="185" cy="120" rx="20" ry="14" fill="rgba(92,130,65,.5)"/>
+    <rect x="184" y="130" width="3" height="22" fill="rgba(72,52,34,.5)"/>
+    <!-- House: FARMHOUSE zone -->
+    <rect x="340" y="100" width="80" height="52" fill="rgba(62,54,44,.55)"/>
+    <polygon points="334,100 426,100 380,68" fill="rgba(80,68,54,.6)"/>
+    <rect x="358" y="120" width="18" height="32" fill="rgba(42,92,120,.2)"/>
+    <rect x="392" y="115" width="22" height="16" fill="rgba(42,92,120,.2)"/>
+    <ellipse cx="332" cy="120" rx="18" ry="14" fill="rgba(80,115,58,.55)"/>
+    <rect x="331" y="130" width="3" height="22" fill="rgba(72,52,34,.5)"/>
+    <!-- Pond edge: bamboo + water -->
+    <rect x="494" y="38" width="5" height="114" fill="rgba(95,130,65,.7)"/>
+    <rect x="504" y="28" width="4" height="124" fill="rgba(108,142,72,.65)"/>
+    <rect x="512" y="52" width="4" height="100" fill="rgba(92,125,62,.6)"/>
+    <rect x="535" y="140" width="55" height="12" fill="rgba(42,92,120,.3)"/>
+    <ellipse cx="550" cy="138" rx="12" ry="4" fill="rgba(85,138,88,.5)"/>
+    <ellipse cx="575" cy="136" rx="10" ry="4" fill="rgba(85,138,88,.45)"/>
+    <!-- Meadow: grasses -->
+    <line x1="594" y1="152" x2="590" y2="128" stroke="rgba(145,178,95,.65)" stroke-width="2.5"/>
+    <line x1="604" y1="152" x2="608" y2="122" stroke="rgba(145,178,95,.6)" stroke-width="2.5"/>
+    <line x1="620" y1="152" x2="616" y2="130" stroke="rgba(135,168,88,.6)" stroke-width="2.5"/>
+    <line x1="636" y1="152" x2="640" y2="124" stroke="rgba(155,188,102,.65)" stroke-width="2.5"/>
+    <line x1="654" y1="152" x2="650" y2="128" stroke="rgba(145,178,95,.6)" stroke-width="2.5"/>
+    <line x1="670" y1="152" x2="674" y2="132" stroke="rgba(155,188,102,.62)" stroke-width="2.5"/>
+    <!-- Height scale -->
+    <line x1="10" y1="20" x2="10" y2="152" stroke="rgba(255,255,255,.12)" stroke-width="1"/>
+    <text x="14" y="24"  font-size="7" fill="rgba(255,255,255,.3)" font-family="monospace">20m</text>
+    <text x="14" y="78"  font-size="7" fill="rgba(255,255,255,.3)" font-family="monospace">10m</text>
+    <text x="14" y="118" font-size="7" fill="rgba(255,255,255,.3)" font-family="monospace">5m</text>
+    <text x="14" y="155" font-size="7" fill="rgba(255,255,255,.3)" font-family="monospace">0</text>
+  </svg>
+
+  <!-- Biodiversity targets -->
+  <div class="g2" style="margin-bottom:20px;">
+    <div style="background:#fff;border:1px solid var(--rule2);padding:20px;">
+      <div class="panel-lbl" style="margin-bottom:12px;">BIODIVERSITY TRAJECTORY · BIRD SPECIES</div>
+      <svg viewBox="0 0 300 160" style="width:100%;display:block;">
+        <!-- Y axis -->
+        <line x1="40" y1="20" x2="40" y2="140" stroke="#eee" stroke-width="1"/>
+        <!-- Y labels -->
+        <text x="36" y="24" font-size="8" fill="#aaa" text-anchor="end" font-family="monospace">100</text>
+        <text x="36" y="72" font-size="8" fill="#aaa" text-anchor="end" font-family="monospace">50</text>
+        <text x="36" y="140" font-size="8" fill="#aaa" text-anchor="end" font-family="monospace">0</text>
+        <!-- Grid -->
+        <line x1="40" y1="20" x2="290" y2="20" stroke="rgba(74,124,58,.15)" stroke-width="1" stroke-dasharray="4,3"/>
+        <line x1="40" y1="72" x2="290" y2="72" stroke="rgba(74,124,58,.1)" stroke-width="1" stroke-dasharray="4,3"/>
+        <!-- Trajectory line -->
+        <polyline points="55,133 105,122 165,95 215,65 270,28"
+          fill="none" stroke="#2E5C2E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+        <!-- Dots -->
+        <circle cx="55" cy="133" r="5" fill="#2A5C78"/>
+        <circle cx="105" cy="122" r="4" fill="rgba(46,92,46,.6)"/>
+        <circle cx="165" cy="95" r="4" fill="rgba(46,92,46,.7)"/>
+        <circle cx="215" cy="65" r="4" fill="rgba(46,92,46,.8)"/>
+        <circle cx="270" cy="28" r="5" fill="var(--green)"/>
+        <!-- Labels -->
+        <text x="55" y="148" font-size="8" fill="#7A7060" text-anchor="middle" font-family="monospace">Now</text>
+        <text x="55" y="158" font-size="8" fill="#2A5C78" text-anchor="middle" font-family="monospace">7 sp</text>
+        <text x="105" y="148" font-size="8" fill="#7A7060" text-anchor="middle" font-family="monospace">Y2</text>
+        <text x="165" y="148" font-size="8" fill="#7A7060" text-anchor="middle" font-family="monospace">Y5</text>
+        <text x="165" y="158" font-size="8" fill="#2E5C2E" text-anchor="middle" font-family="monospace">30–50</text>
+        <text x="215" y="148" font-size="8" fill="#7A7060" text-anchor="middle" font-family="monospace">Y10</text>
+        <text x="215" y="158" font-size="8" fill="#2E5C2E" text-anchor="middle" font-family="monospace">60–100</text>
+        <text x="270" y="148" font-size="8" fill="#7A7060" text-anchor="middle" font-family="monospace">Y15</text>
+        <text x="270" y="158" font-size="8" fill="var(--green)" text-anchor="middle" font-family="monospace">100+</text>
+      </svg>
+    </div>
+    <div class="panel-gold">
+      <div class="panel-lbl">SOIL CARBON IMPROVEMENT ROADMAP</div>
+      <table class="data-tbl" style="margin-top:10px;">
+        <tr><th>Phase</th><th>Period</th><th>OC Target</th></tr>
+        <tr><td>Baseline</td><td>Today</td><td class="lo">0.42–0.56%</td></tr>
+        <tr><td>Biomass Start</td><td>Year 1–2</td><td class="val">0.5–0.6%</td></tr>
+        <tr><td>Cycle Establishment</td><td>Year 3–5</td><td class="val">0.6–0.8%</td></tr>
+        <tr><td>Network Maturity</td><td>Year 5–7</td><td class="val">0.8–1.0%</td></tr>
+        <tr><td>Target Achieved</td><td>Year 7–10</td><td class="ok">≥1.0%</td></tr>
+      </table>
+      <div style="margin-top:12px;font-size:12.5px;color:var(--mid);">Achieved through: Gliricidia chop-drop, Pongamia nitrogen-fixing, Vetiver groundcover, horse gram cover crops — all available locally in Kolar.</div>
+    </div>
+  </div>
+
+  <!-- Experience sequence -->
+  <div class="panel-lbl" style="margin-bottom:10px;">ESTATE EXPERIENCE SEQUENCE · ARRIVAL TO ORCHARD</div>
+  <div style="display:flex;gap:0;overflow-x:auto;border:1px solid var(--rule2);background:#fff;">
+    <div style="flex:1;min-width:90px;padding:14px 10px;text-align:center;border-right:1px solid var(--rule);">
+      <div style="font-size:18px;margin-bottom:6px;">🚗</div>
+      <div style="font-size:11px;color:var(--green);font-weight:600;font-family:'Cormorant Garamond',serif;">Arrival</div>
+      <div style="font-size:10px;color:var(--muted);">Native canopy drive</div>
+    </div>
+    <div style="flex:1;min-width:90px;padding:14px 10px;text-align:center;border-right:1px solid var(--rule);background:var(--gold-lt);">
+      <div style="font-size:18px;margin-bottom:6px;">🏡</div>
+      <div style="font-size:11px;color:var(--gold);font-weight:600;font-family:'Cormorant Garamond',serif;">Court &amp; Verandah</div>
+      <div style="font-size:10px;color:var(--muted);">Fragrant sensory entry</div>
+    </div>
+    <div style="flex:1;min-width:90px;padding:14px 10px;text-align:center;border-right:1px solid var(--rule);">
+      <div style="font-size:18px;margin-bottom:6px;">🌿</div>
+      <div style="font-size:11px;color:var(--green);font-weight:600;font-family:'Cormorant Garamond',serif;">Wellness Garden</div>
+      <div style="font-size:10px;color:var(--muted);">Yoga · Meditation</div>
+    </div>
+    <div style="flex:1;min-width:90px;padding:14px 10px;text-align:center;border-right:1px solid var(--rule);background:var(--water-lt);">
+      <div style="font-size:18px;margin-bottom:6px;">🌊</div>
+      <div style="font-size:11px;color:var(--water);font-weight:600;font-family:'Cormorant Garamond',serif;">Reflection Pond</div>
+      <div style="font-size:10px;color:var(--muted);">Bird waterpoint · Lotus</div>
+    </div>
+    <div style="flex:1;min-width:90px;padding:14px 10px;text-align:center;border-right:1px solid var(--rule);">
+      <div style="font-size:18px;margin-bottom:6px;">🥬</div>
+      <div style="font-size:11px;color:var(--green);font-weight:600;font-family:'Cormorant Garamond',serif;">Kitchen Garden</div>
+      <div style="font-size:10px;color:var(--muted);">Herbs · Vegetables</div>
+    </div>
+    <div style="flex:1;min-width:90px;padding:14px 10px;text-align:center;border-right:1px solid var(--rule);background:var(--green-lt);">
+      <div style="font-size:18px;margin-bottom:6px;">🌳</div>
+      <div style="font-size:11px;color:var(--green2);font-weight:600;font-family:'Cormorant Garamond',serif;">Orchard Walk</div>
+      <div style="font-size:10px;color:var(--muted);">Mango · Guava · Jamun</div>
+    </div>
+    <div style="flex:1;min-width:90px;padding:14px 10px;text-align:center;">
+      <div style="font-size:18px;margin-bottom:6px;">🌅</div>
+      <div style="font-size:11px;color:var(--soil);font-weight:600;font-family:'Cormorant Garamond',serif;">Sunset Point</div>
+      <div style="font-size:10px;color:var(--muted);">Hill view · Fire pit</div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="doc-footer">
+  <div>
+    <div class="df-firm">GREENSCAPE DESIGNZ</div>
+    <div class="df-ref" style="margin-top:4px;">LANDSCAPE ARCHITECTURE · ECOLOGICAL DESIGN · RESILIENCE STRATEGY</div>
+    <div class="df-ref">SG Palya, Bengaluru · greenscapedesignz@gmail.com · +91 88613 17426</div>
+  </div>
+  <div style="text-align:center;">
+    <div style="font-family:'Cormorant Garamond',serif;font-size:16px;font-style:italic;color:var(--gold2);">Kolar Living Watershed Orchard Estate</div>
+    <div class="df-ref" style="margin-top:3px;">Chandra Reddy &amp; Family Farm Estate · 23.06 Acres</div>
+  </div>
+  <div style="text-align:right;">
+    <div class="df-ref">Anirban Pal · Principal Landscape Architect</div>
+    <div class="df-ref">B.Arch (Landscape) SPA New Delhi</div>
+    <div class="df-ref" style="margin-top:4px;color:rgba(196,166,46,.45);">GSD/KOL/2026/001 · June 2026</div>
+  </div>
+</div>
+
+</div><!-- /page-wrap -->
+</body>
+</html>
